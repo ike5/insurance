@@ -1,8 +1,8 @@
-# Grim Repo Mutual
+# Prompt & Casualty AI Mutual
 
 > Your agent has root. We have a policy for that.
 
-A satirical "insurance for rogue AI agents" concept site by **Code By Level LLC**.
+Pure satire: an "insurance company for rogue AI agents" by **Code By Level LLC** (California).
 **It is not insurance.** See `site/terms.html`.
 
 The full creative brief is in [`BRAINSTORM.md`](BRAINSTORM.md). It covers the brand, the cost model, the scenarios, and the design references.

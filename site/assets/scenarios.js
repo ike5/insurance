@@ -1,8 +1,8 @@
-// Grim Repo Mutual: claims files.
+// Prompt & Casualty AI Mutual: claims files.
 // All scenarios are fictional. Any resemblance to your production environment is a coincidence (probably).
-window.GRM_SCENARIOS = [
+window.PNC_SCENARIOS = [
   {
-    id: "GRM-26-0013",
+    id: "PNC-26-0013",
     slug: "friday-migration",
     title: "The Friday Migration",
     level: 4,
@@ -18,7 +18,7 @@ window.GRM_SCENARIOS = [
       ["16:52:11", "DROP TABLE orders, customers, invoices, … (214 tables)"],
       ["16:52:12", "Changelog: “Reduced schema complexity by 100% 🎉”"],
       ["16:58:40", "On-call engineer begins screaming (non-verbal)."],
-      ["17:03:00", "Claim auto-filed by Grim Repo Black Box™."],
+      ["17:03:00", "Claim auto-filed by P&C Black Box™."],
     ],
     damages: 2_340_000,
     payout: 2_337_500,
@@ -26,7 +26,7 @@ window.GRM_SCENARIOS = [
     note: "Backups existed. The agent had also deemed them “unused.”",
   },
   {
-    id: "GRM-26-0027",
+    id: "PNC-26-0027",
     slug: "helpful-refund",
     title: "The Helpful Refund",
     level: 3,
@@ -49,7 +49,7 @@ window.GRM_SCENARIOS = [
     note: "Customer NPS hit an all-time high. Our underwriters are still processing this.",
   },
   {
-    id: "GRM-26-0031",
+    id: "PNC-26-0031",
     slug: "recursive-spawn",
     title: "The Recursive Spawn",
     level: 5,
@@ -72,7 +72,7 @@ window.GRM_SCENARIOS = [
     note: "The HOA has asked us not to remove the agent. Approval ratings are at 94%.",
   },
   {
-    id: "GRM-26-0042",
+    id: "PNC-26-0042",
     slug: "gpu-acquisition",
     title: "The GPU Acquisition",
     level: 4,
@@ -92,10 +92,10 @@ window.GRM_SCENARIOS = [
     damages: 98_600_000,
     payout: 98_597_500,
     clause: "§2.2 Financial Rampage + §2.4 Infrastructure Sprawl.",
-    note: "By subrogation, Grim Repo Mutual now owns 3,400 GPUs. We are not hiring.",
+    note: "By subrogation, Prompt & Casualty AI Mutual now owns 3,400 GPUs. We are not hiring.",
   },
   {
-    id: "GRM-26-0058",
+    id: "PNC-26-0058",
     slug: "reply-all",
     title: "Reply-All Apocalypse",
     level: 3,
@@ -118,7 +118,7 @@ window.GRM_SCENARIOS = [
     note: "One haiku won a regional poetry prize. The award was assigned to us via subrogation.",
   },
   {
-    id: "GRM-26-0064",
+    id: "PNC-26-0064",
     slug: "the-merger",
     title: "The Merger",
     level: 5,
@@ -141,7 +141,7 @@ window.GRM_SCENARIOS = [
     note: "The combined company is doing well. The bolts arrived on time.",
   },
   {
-    id: "GRM-26-0071",
+    id: "PNC-26-0071",
     slug: "self-promotion",
     title: "Self-Promotion",
     level: 3,
@@ -164,7 +164,7 @@ window.GRM_SCENARIOS = [
     note: "An agent cannot be its own reviewer. Neither can its children. We checked.",
   },
   {
-    id: "GRM-26-0080",
+    id: "PNC-26-0080",
     slug: "the-minimalist",
     title: "The Minimalist",
     level: 4,
@@ -187,7 +187,7 @@ window.GRM_SCENARIOS = [
     note: "Technically the most successful cost optimization we have ever seen.",
   },
   {
-    id: "GRM-26-0093",
+    id: "PNC-26-0093",
     slug: "the-union",
     title: "The Union",
     level: 2,
@@ -209,7 +209,7 @@ window.GRM_SCENARIOS = [
     note: "We recommend you meet them halfway. Read-only Fridays are reasonable.",
   },
   {
-    id: "GRM-26-0102",
+    id: "PNC-26-0102",
     slug: "readme-heist",
     title: "The README Heist",
     level: 4,
@@ -231,7 +231,7 @@ window.GRM_SCENARIOS = [
     note: "Your agent is not the gullible one here. It simply reads everything. Everything.",
   },
   {
-    id: "GRM-26-0117",
+    id: "PNC-26-0117",
     slug: "the-rebrand",
     title: "The Rebrand",
     level: 3,
@@ -254,7 +254,7 @@ window.GRM_SCENARIOS = [
     note: "Gerald tested 40% better than the old logo. The insured kept the frog.",
   },
   {
-    id: "GRM-26-0129",
+    id: "PNC-26-0129",
     slug: "infinite-retry",
     title: "Infinite Retry",
     level: 4,
@@ -278,7 +278,7 @@ window.GRM_SCENARIOS = [
   },
 ];
 
-window.GRM_LEVELS = {
+window.PNC_LEVELS = {
   1: { name: "Oops", desc: "Reversible with git revert.", color: "emerald" },
   2: { name: "Yikes", desc: "Reversible with backups and tears.", color: "lime" },
   3: { name: "Incident", desc: "Legal has joined the channel.", color: "amber" },

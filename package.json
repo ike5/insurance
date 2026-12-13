@@ -1,8 +1,8 @@
 {
-  "name": "grim-repo-mutual",
+  "name": "prompt-and-casualty",
   "version": "1.0.0",
   "private": true,
-  "description": "Grim Repo Mutual: concept insurance site for rogue AI agents, by Code By Level LLC.",
+  "description": "Prompt & Casualty AI Mutual: concept insurance site for rogue AI agents, by Code By Level LLC.",
   "scripts": {
     "build": "tailwindcss -i ./src/styles.css -o ./site/assets/styles.css --minify",
     "dev": "tailwindcss -i ./src/styles.css -o ./site/assets/styles.css --watch",

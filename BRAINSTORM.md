@@ -1,7 +1,9 @@
-# Grim Repo Mutual: Brainstorm
+# Prompt & Casualty AI Mutual: Brainstorm
 
 > Insurance for when your AI agent "takes initiative."
-> A concept site from **Code By Level LLC**.
+> Pure satire from **Code By Level LLC** (California).
+
+**Chosen name: Prompt & Casualty AI Mutual.** It is a pun on "property & casualty" insurance. The logo is a terminal prompt `>` with a red cursor.
 
 ## 1. Brand
 
@@ -9,12 +11,12 @@ Names considered:
 
 | Name | Notes |
 | --- | --- |
-| **Grim Repo Mutual** ✅ | Grim Reaper + git repo. It sounds deadly and nerdy at once, and the logo almost draws itself (a scythe that is also a git branch). |
+| Grim Repo Mutual (first draft) | Grim Reaper + git repo. It sounds deadly and nerdy at once, and the logo almost draws itself (a scythe that is also a git branch). |
 | Paperclip Mutual | A paperclip-maximizer joke. Insiders love it, but it's too inside-baseball. |
 | Skynet & Sons | Funny, but it leans on someone else's IP. |
 | Kill Switch Casualty | Strong, but more scary than funny. |
 | sudo rm -rf Assurance | Hard to say out loud. |
-| Last Prompt Life & Casualty | Good, so it's kept as the name of a product tier. |
+| **Prompt & Casualty AI Mutual** ✅ | Chosen. Reads like a real carrier name until you read it twice. |
 
 **Taglines**
 - "Your agent has root access and no remorse. We have a policy for that."
@@ -109,4 +111,4 @@ Choose one: **$2,500 cash**, **1M tokens of sincere apology**, or **one (1) GPU*
 ## 7. Risks and critique
 - **Regulatory:** selling insurance without a license is illegal in every US state. The site must clearly say it is a concept or parody with no insurance offer, or the CTAs must become "Join the waitlist" rather than "Buy." We use a waitlist and clear disclaimers.
 - **Trademarks:** the parody mentions no real vendors by name. We say "a major cloud provider," and so on.
-- **Terms:** a placeholder written for a lawyer to review. The governing state and contact email still need confirming.
+- **Terms:** governed by California law. A contact email still needs adding before launch.

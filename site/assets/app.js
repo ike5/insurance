@@ -1,4 +1,4 @@
-// Grim Repo Mutual: site behavior. No trackers, no cookies, no data leaves your browser.
+// Prompt & Casualty AI Mutual: site behavior. No trackers, no cookies, no data leaves your browser.
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -31,7 +31,7 @@
     denied: ["Denied", "bg-zinc-400/10 text-zinc-300 ring-zinc-400/30"],
   };
   const levelBadge = (lvl) => {
-    const L = (window.GRM_LEVELS || {})[lvl] || { name: "" };
+    const L = (window.PNC_LEVELS || {})[lvl] || { name: "" };
     return `<span class="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium ring-1 ring-inset ${LEVEL_STYLE[lvl]}">
       <span class="size-1.5 rounded-full bg-current"></span>R${lvl} · ${esc(L.name)}</span>`;
   };
@@ -88,7 +88,7 @@
       </div>
     </article>`;
 
-  const data = window.GRM_SCENARIOS || [];
+  const data = window.PNC_SCENARIOS || [];
   const teasers = $("[data-scenario-teasers]");
   if (teasers) {
     const picks = ["recursive-spawn", "the-merger", "the-minimalist"];
@@ -226,7 +226,7 @@
       const risk = Math.min(1, Math.log10(tier.base * mult * spawn) / 6);
       const lvl = Math.max(1, Math.min(5, Math.ceil(risk * 5)));
       out("index").style.width = `${Math.max(6, risk * 100)}%`;
-      out("index-label").textContent = `R${lvl} · ${window.GRM_LEVELS[lvl].name}`;
+      out("index-label").textContent = `R${lvl} · ${window.PNC_LEVELS[lvl].name}`;
     };
 
     calc.addEventListener("input", compute);
@@ -244,7 +244,7 @@
       if (msg) {
         msg.hidden = false;
         msg.textContent =
-          "You’re on the list. (Not really. This is a concept site and nothing was sent anywhere. But we appreciate the gesture.)";
+          "You’re on the list. (Not really. This is satire, and nothing was sent anywhere. But we appreciate the gesture.)";
       }
     }),
   );
