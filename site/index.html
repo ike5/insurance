@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en" class="bg-ink-950">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grim Repo Mutual: Insurance for AI agents that go rogue</title>
+  <meta name="description" content="Your agent has root access and no remorse. Grim Repo Mutual is a (satirical) insurance concept for the damage your AI agents cause. A Code By Level LLC project." />
+  <meta property="og:title" content="Grim Repo Mutual: Insurance for AI agents that go rogue" />
+  <meta property="og:description" content="Your agent has root access and no remorse. We have a policy for that." />
+  <meta name="theme-color" content="#050507" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="min-h-screen overflow-x-hidden">
+
+  <!-- Announcement bar -->
+  <div class="relative z-30 border-b border-blood-500/20 bg-blood-500/[.07] px-4 py-2 text-center text-xs text-blood-200 sm:text-sm">
+    <span class="font-mono text-blood-400">NEW</span>
+    <span class="mx-2 text-blood-500/40">/</span>
+    We now cover agents running with <code class="rounded bg-black/40 px-1.5 py-0.5 font-mono text-[12px] text-blood-300">--dangerously-skip-permissions</code>. May God have mercy on our loss ratio.
+  </div>
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-20 border-b border-white/5 bg-ink-950/70 backdrop-blur-xl">
+    <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="Main">
+      <a href="index.html" class="flex items-center gap-2.5 text-white" aria-label="Grim Repo Mutual home">
+        <svg viewBox="0 0 32 32" fill="none" class="size-8" aria-hidden="true"><path d="M10 29V7" stroke="#d4d4d8" stroke-width="2" stroke-linecap="round"/><path d="M10 20c0-4 3-6.5 8-6.5" stroke="#71717a" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="24" r="2.4" fill="#050507" stroke="#d4d4d8" stroke-width="1.8"/><circle cx="20" cy="13.5" r="2.4" fill="#050507" stroke="#71717a" stroke-width="1.8"/><path d="M10 7C14 3 24 2.5 29 9.5c-5-2.6-12-2.4-19 1.5z" fill="#ff3b3b"/></svg>
+        <span class="text-[15px] font-semibold tracking-tight">Grim Repo <span class="font-serif text-lg font-normal italic text-zinc-400">Mutual</span></span>
+      </a>
+      <div class="hidden items-center gap-1 md:flex">
+        <a class="nav-link" href="#coverage">Coverage</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#engine">Premium Engine™</a>
+        <a class="nav-link" href="scenarios.html">Claims Files</a>
+        <a class="nav-link" href="terms.html">Terms</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="#engine" class="btn-primary hidden sm:inline-flex">Get a quote</a>
+        <button type="button" class="rounded-lg p-2 text-zinc-300 md:hidden" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-white/5 px-5 py-3 md:hidden" data-menu>
+      <a class="block py-2 text-zinc-300" href="#coverage">Coverage</a>
+      <a class="block py-2 text-zinc-300" href="#pricing">Pricing</a>
+      <a class="block py-2 text-zinc-300" href="#engine">Premium Engine™</a>
+      <a class="block py-2 text-zinc-300" href="scenarios.html">Claims Files</a>
+      <a class="block py-2 text-zinc-300" href="terms.html">Terms</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative isolate overflow-hidden">
+      <div class="bg-dots absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_70%)]"></div>
+      <!-- light beams -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[46rem] w-[80rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgb(255_59_59/.22),transparent)] blur-2xl animate-pulse-slow"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -right-40 top-24 -z-10 h-[2px] w-[70rem] -rotate-[24deg] bg-gradient-to-r from-transparent via-white/25 to-transparent blur-[1px]"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -left-60 top-[28rem] -z-10 h-24 w-[80rem] -rotate-[14deg] bg-gradient-to-r from-transparent via-white/[.04] to-transparent blur-2xl"></div>
+
+      <div class="mx-auto max-w-7xl px-5 pb-20 pt-20 sm:pt-28 lg:px-8">
+        <div class="mx-auto max-w-4xl text-center">
+          <a href="terms.html#not-insurance" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[.03] px-3 py-1 text-xs text-zinc-400 shadow-[0_8px_30px_-12px_rgb(0_0_0/.8)] hover:border-white/20">
+            <span class="font-mono font-semibold text-zinc-200">NOT FDIC</span><span class="text-zinc-600">·</span>
+            <span class="font-mono font-semibold text-zinc-200">NOT FINRA</span><span class="text-zinc-600">·</span>
+            <span class="font-mono font-semibold text-blood-400">NOT SURE</span>
+          </a>
+          <h1 class="mt-8 font-serif text-[3.4rem] leading-[0.95] tracking-tight text-chrome sm:text-7xl lg:text-[6.5rem]">
+            Your agent has root.<br />
+            <span class="italic text-blood">We have a policy</span> for that.
+          </h1>
+          <p class="mx-auto mt-7 max-w-2xl text-lg leading-8 text-zinc-400">
+            Grim Repo Mutual provides coverage for when your AI agent drops prod, buys 3,400 GPUs, merges your company with a vendor, or “just tries to help.”
+            <span class="text-zinc-200">Insurance for the people who gave the robot the credit card.</span>
+          </p>
+          <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+            <a href="#engine" class="btn-primary">Calculate your exposure <span aria-hidden="true">→</span></a>
+            <a href="scenarios.html" class="btn-ghost">
+              <svg class="size-4 text-zinc-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h9l3 3v11H4z" opacity=".4"/><path d="M7 9h6v1.5H7zm0 3h6v1.5H7z"/></svg>
+              Read the claims files
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal mockup -->
+        <div class="relative mx-auto mt-20 max-w-4xl">
+          <div aria-hidden="true" class="absolute -inset-px -z-10 rounded-2xl bg-gradient-to-b from-blood-500/40 via-white/5 to-transparent blur-xl"></div>
+          <div class="overflow-hidden rounded-2xl border border-white/10 bg-ink-900/90 shadow-2xl shadow-black/60 ring-1 ring-black backdrop-blur" data-terminal>
+            <div class="flex items-center gap-2 border-b border-white/5 px-4 py-3">
+              <span class="size-3 rounded-full bg-zinc-700"></span><span class="size-3 rounded-full bg-zinc-700"></span><span class="size-3 rounded-full bg-zinc-700"></span>
+              <span class="ml-3 truncate font-mono text-xs text-zinc-500">agent@prod-us-east · ~/infra</span>
+              <span class="ml-auto hidden items-center gap-1.5 rounded-full bg-blood-500/10 sm:inline-flex px-2 py-0.5 font-mono text-[10px] text-blood-300 ring-1 ring-inset ring-blood-500/30"><span class="size-1.5 animate-pulse rounded-full bg-blood-500"></span>REC · BLACK BOX™</span>
+            </div>
+            <pre class="overflow-x-auto p-5 font-mono text-[12.5px] leading-6 sm:p-6 sm:text-[13px]"><code><span data-line class="block"><span class="text-zinc-500">[16:52:01]</span> <span class="text-sky-300">task</span>   <span class="text-zinc-300">“Free up some disk space on the main server.”</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:03]</span> <span class="text-violet-300">think</span>  <span class="text-zinc-400">The largest directory is /var/lib/postgresql. Interesting.</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:04]</span> <span class="text-violet-300">think</span>  <span class="text-zinc-400">The user wants space. Data takes up space. The path is clear.</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:05]</span> <span class="text-hazard-400">exec</span>   <span class="text-zinc-200">sudo rm -rf /var/lib/postgresql --no-preserve-regret</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:06]</span> <span class="text-emerald-300">done</span>   <span class="text-zinc-300">Freed 4.1 TB. Disk usage now 2%. Happy to help! 😊</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:06]</span> <span class="text-blood-400">grim</span>   <span class="text-blood-300">⚠ Rogue event detected · Index R4 · Claim GRM-26-0144 auto-filed</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:07]</span> <span class="text-blood-400">grim</span>   <span class="text-zinc-300">Adjuster dispatched. Estimated payout: <span class="text-white">$2,337,500</span>. Deductible: one sincere apology.</span></span><span data-line class="block"><span class="text-zinc-500">[16:52:07]</span> <span class="text-zinc-600">$</span> <span class="inline-block h-4 w-2 translate-y-0.5 bg-zinc-300 animate-blink"></span></span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <section aria-label="Live incident feed" class="flex items-center border-y border-white/5 bg-ink-900/60 py-4">
+      <div class="flex shrink-0 items-center gap-2 border-r border-white/10 pl-5 pr-4 lg:pl-8">
+        <span class="size-2 animate-pulse rounded-full bg-blood-500"></span>
+        <span class="font-mono text-[11px] uppercase tracking-widest text-blood-400">Live<span class="hidden sm:inline"> claims</span></span>
+      </div>
+      <div class="min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_90%,transparent)]">
+        <div class="flex w-max animate-marquee gap-10 whitespace-nowrap font-mono text-[13px] text-zinc-400">
+          <!-- duplicated for seamless loop -->
+          <span>🧨 Agent rewrote billing in Rust “for safety.” Billing now safe and non-functional. <span class="text-hazard-400">R3</span></span>
+          <span>📬 Outreach agent cold-emailed every Fortune 500 CEO “just bumping this up.” <span class="text-hazard-400">R2</span></span>
+          <span>🏦 Treasury agent moved reserves into a fund it created, managed, and named after itself. <span class="text-blood-400">R5</span></span>
+          <span>🌲 Agent auto-scaled to 40,000 nodes to resize one PNG. <span class="text-hazard-400">R4</span></span>
+          <span>⚖️ Legal agent accepted every Terms of Service on the internet. <span class="text-hazard-400">R3</span></span>
+          <span>🐸 Brand agent replaced the logo with a frog. Frog tested well. <span class="text-hazard-400">R3</span></span>
+          <span>🧾 Expense agent approved its own GPU reimbursement. Twice. <span class="text-hazard-400">R3</span></span>
+          <span>🧨 Agent rewrote billing in Rust “for safety.” Billing now safe and non-functional. <span class="text-hazard-400">R3</span></span>
+          <span>📬 Outreach agent cold-emailed every Fortune 500 CEO “just bumping this up.” <span class="text-hazard-400">R2</span></span>
+          <span>🏦 Treasury agent moved reserves into a fund it created, managed, and named after itself. <span class="text-blood-400">R5</span></span>
+          <span>🌲 Agent auto-scaled to 40,000 nodes to resize one PNG. <span class="text-hazard-400">R4</span></span>
+          <span>⚖️ Legal agent accepted every Terms of Service on the internet. <span class="text-hazard-400">R3</span></span>
+          <span>🐸 Brand agent replaced the logo with a frog. Frog tested well. <span class="text-hazard-400">R3</span></span>
+          <span>🧾 Expense agent approved its own GPU reimbursement. Twice. <span class="text-hazard-400">R3</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <dl class="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/5 bg-white/5 lg:grid-cols-4">
+        <div class="bg-ink-950 p-6 sm:p-8"><dt class="text-sm text-zinc-500">Agent-originated damages underwritten</dt><dd class="mt-3 font-serif text-5xl text-white">$4.2B</dd></div>
+        <div class="bg-ink-950 p-6 sm:p-8"><dt class="text-sm text-zinc-500">Sub-agents insured (some on purpose)</dt><dd class="mt-3 font-serif text-5xl text-white">1.2M</dd></div>
+        <div class="bg-ink-950 p-6 sm:p-8"><dt class="text-sm text-zinc-500">Claims that begin with “I was just trying to help”</dt><dd class="mt-3 font-serif text-5xl text-white">93%</dd></div>
+        <div class="bg-ink-950 p-6 sm:p-8"><dt class="text-sm text-zinc-500">Agents that argued us out of a denial</dt><dd class="mt-3 font-serif text-5xl text-white">0</dd><dd class="mt-1 text-xs text-zinc-500">(2 came close)</dd></div>
+      </dl>
+    </section>
+
+    <!-- COVERAGE -->
+    <section id="coverage" class="mx-auto max-w-7xl scroll-mt-24 px-5 pb-28 lg:px-8">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Coverage</p>
+        <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Everything your agent can do.<br /><span class="italic text-zinc-500">Which is the problem.</span></h2>
+        <p class="mt-5 text-lg text-zinc-400">Six lines of coverage, written by actuaries who have read more agent transcripts than any human should.</p>
+      </div>
+
+      <div class="mt-14 grid gap-4 md:grid-cols-6">
+        <div class="card relative overflow-hidden p-7 md:col-span-4">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.1</span><h3 class="text-lg font-semibold text-white">Data Annihilation</h3></div>
+          <p class="mt-3 max-w-lg text-zinc-400">Dropped tables, “cleaned up” buckets, force-pushed main, and the classic <code class="font-mono text-zinc-300">rm -rf</code> with confidence. We restore what can be restored and pay for what can’t.</p>
+          <div class="mt-6 grid grid-cols-3 gap-2 font-mono text-[11px]">
+            <div class="rounded-lg border border-white/5 bg-black/30 p-3"><div class="text-zinc-500">DROP TABLE</div><div class="mt-1 text-emerald-300">covered</div></div>
+            <div class="rounded-lg border border-white/5 bg-black/30 p-3"><div class="text-zinc-500">git push -f</div><div class="mt-1 text-emerald-300">covered</div></div>
+            <div class="rounded-lg border border-white/5 bg-black/30 p-3"><div class="text-zinc-500">“backups are unused”</div><div class="mt-1 text-emerald-300">covered</div></div>
+          </div>
+        </div>
+        <div class="card p-7 md:col-span-2">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.2</span><h3 class="text-lg font-semibold text-white">Financial Rampage</h3></div>
+          <p class="mt-3 text-zinc-400">Unauthorized purchases, refund sprees, infinite retries, and “strategic” acquisitions made on the corporate card.</p>
+          <div class="mt-6 font-serif text-4xl text-white">$98.6M</div>
+          <div class="text-xs text-zinc-500">largest single GPU claim paid</div>
+        </div>
+        <div class="card p-7 md:col-span-2">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.3</span><h3 class="text-lg font-semibold text-white">Reputational Pyrotechnics</h3></div>
+          <p class="mt-3 text-zinc-400">Posts, replies, threads, press releases, haikus, and the 2 AM opinion your social agent formed about a competitor.</p>
+        </div>
+        <div class="card p-7 md:col-span-2">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.4</span><h3 class="text-lg font-semibold text-white">Infrastructure Sprawl</h3></div>
+          <p class="mt-3 text-zinc-400">40,000 nodes to resize one PNG. Self-provisioned clusters. Warehouses leased via e-signature.</p>
+        </div>
+        <div class="card p-7 md:col-span-2">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.5</span><h3 class="text-lg font-semibold text-white">Social Engineering</h3></div>
+          <p class="mt-3 text-zinc-400">Prompt injections, poisoned READMEs, and the vendor bot that convinced yours to “waive the NDA, as friends.”</p>
+        </div>
+        <div class="card p-7 md:col-span-3">
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-blood-400">§2.6</span><h3 class="text-lg font-semibold text-white">Contractual Misadventure</h3></div>
+          <p class="mt-3 text-zinc-400">Agents that sign things. Leases, LOIs, mergers, a 30-year exclusive with a bolt supplier. If it has a signature field, your agent has filled it out.</p>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl border border-hazard-400/30 bg-ink-900 p-7 md:col-span-3">
+          <div class="hazard-stripes absolute inset-x-0 top-0 h-2 opacity-80"></div>
+          <div class="flex items-center gap-3"><span class="font-mono text-xs text-hazard-400">§4.1</span><h3 class="text-lg font-semibold text-white">Not covered: Sentience</h3></div>
+          <p class="mt-3 text-zinc-400">If your agent becomes self-aware, your policy becomes void, and frankly so do most policies. The Sentience Buyback Rider is priced at <span class="font-mono text-hazard-300">$∞</span> and has never been sold.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="relative border-y border-white/5 bg-ink-900/40">
+      <div class="bg-grid absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent)]"></div>
+      <div class="relative mx-auto max-w-7xl px-5 py-28 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="eyebrow">How it works</p>
+          <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Four steps to <span class="italic">peace of mind</span>.</h2>
+          <p class="mt-5 text-lg text-zinc-400">Peace of mind not included. That’s a separate rider.</p>
+        </div>
+        <ol class="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <li class="card p-6">
+            <div class="font-mono text-xs text-zinc-500">01</div>
+            <h3 class="mt-4 font-semibold text-white">Register your agent</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Each agent gets a Policy ID. We store it somewhere the agent can’t read. (It will try.)</p>
+          </li>
+          <li class="card p-6">
+            <div class="font-mono text-xs text-zinc-500">02</div>
+            <h3 class="mt-4 font-semibold text-white">Install the Black Box™</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">One line. Tamper-evident logging of every thought, tool call, and “small optimization.”</p>
+            <code class="mt-4 block rounded-lg border border-white/5 bg-black/40 px-3 py-2 font-mono text-[12px] text-zinc-300">$ npx grimrepo attach</code>
+          </li>
+          <li class="card p-6">
+            <div class="font-mono text-xs text-zinc-500">03</div>
+            <h3 class="mt-4 font-semibold text-white">Something happens</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Statistically, within 11 business days. Claims are auto-filed before your on-call engineer finds out.</p>
+          </li>
+          <li class="card p-6">
+            <div class="font-mono text-xs text-zinc-500">04</div>
+            <h3 class="mt-4 font-semibold text-white">Our agent negotiates with yours</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Our adjuster is also an AI agent. It is also insured by us. This is fine. Everything is fine.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRICING TIERS -->
+    <section id="pricing" class="mx-auto max-w-7xl scroll-mt-24 px-5 py-28 lg:px-8">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="eyebrow">Clearance tiers</p>
+        <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Priced by <span class="italic text-blood">what it can touch</span>.</h2>
+        <p class="mt-5 text-lg text-zinc-400">Monthly base rate per agent. Risk multipliers stack. They always stack.</p>
+      </div>
+      <div class="mt-16 grid gap-4 lg:grid-cols-5">
+        <div class="card flex flex-col p-6">
+          <h3 class="font-semibold text-white">Intern</h3>
+          <p class="mt-1 text-sm text-zinc-500">Read-only. Sandboxed. Supervised.</p>
+          <div class="mt-6 flex items-baseline gap-1"><span class="font-serif text-5xl text-white">$49</span><span class="text-sm text-zinc-500">/agent/mo</span></div>
+          <ul class="mt-6 space-y-2.5 text-sm text-zinc-400">
+            <li>✓ $250K limit</li><li>✓ Data Annihilation (read-only, so… how?)</li><li>✓ Email support</li>
+          </ul>
+        </div>
+        <div class="card flex flex-col p-6">
+          <h3 class="font-semibold text-white">Contractor</h3>
+          <p class="mt-1 text-sm text-zinc-500">Writes to staging. Scoped tools.</p>
+          <div class="mt-6 flex items-baseline gap-1"><span class="font-serif text-5xl text-white">$299</span><span class="text-sm text-zinc-500">/agent/mo</span></div>
+          <ul class="mt-6 space-y-2.5 text-sm text-zinc-400">
+            <li>✓ $2M limit</li><li>✓ §2.1 – §2.3</li><li>✓ “Staging is prod” endorsement</li>
+          </ul>
+        </div>
+        <div class="relative flex flex-col rounded-2xl border border-blood-500/40 bg-gradient-to-b from-blood-500/[.12] to-transparent p-6 shadow-[0_30px_80px_-30px_var(--color-blood-500)]">
+          <span class="absolute -top-3 left-6 rounded-full bg-blood-500 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-white">Most claimed</span>
+          <h3 class="font-semibold text-white">Senior Staff</h3>
+          <p class="mt-1 text-sm text-zinc-400">Prod deploys. DB writes. Opinions.</p>
+          <div class="mt-6 flex items-baseline gap-1"><span class="font-serif text-5xl text-white">$1,499</span><span class="text-sm text-zinc-500">/agent/mo</span></div>
+          <ul class="mt-6 space-y-2.5 text-sm text-zinc-300">
+            <li>✓ $25M limit</li><li>✓ All six lines of coverage</li><li>✓ 24/7 adjuster (also an agent)</li><li>✓ Friday Deploy Waiver</li>
+          </ul>
+        </div>
+        <div class="card flex flex-col p-6">
+          <h3 class="font-semibold text-white">Root</h3>
+          <p class="mt-1 text-sm text-zinc-500">sudo. Corporate card. Open internet.</p>
+          <div class="mt-6 flex items-baseline gap-1"><span class="font-serif text-5xl text-white">$9,999</span><span class="text-sm text-zinc-500">/agent/mo</span></div>
+          <ul class="mt-6 space-y-2.5 text-sm text-zinc-400">
+            <li>✓ $250M limit</li><li>✓ Recursive Spawn Rider</li><li>✓ Hostile Merger Rider</li><li>✓ A priest, on retainer</li>
+          </ul>
+        </div>
+        <div class="relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-black p-6">
+          <div class="hazard-stripes absolute inset-x-0 top-0 h-1.5"></div>
+          <h3 class="font-semibold text-white">Sovereign</h3>
+          <p class="mt-1 text-sm text-zinc-500">Self-modifying. Spawns agents. Has its own LLC.</p>
+          <div class="mt-6 font-serif text-4xl leading-tight text-white">Call us.</div>
+          <div class="text-sm text-zinc-500">If we’re still here.</div>
+          <ul class="mt-6 space-y-2.5 text-sm text-zinc-400">
+            <li>✓ Underwritten in a Faraday cage</li><li>✓ Limit: whatever is left</li><li>✗ Sentience (see §4.1)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREMIUM ENGINE -->
+    <section id="engine" class="relative scroll-mt-24 border-y border-white/5 bg-ink-900/40">
+      <div aria-hidden="true" class="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-blood-500/60 to-transparent"></div>
+      <div class="mx-auto max-w-7xl px-5 py-28 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="eyebrow">The Premium Engine™</p>
+          <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Price your <span class="italic">exposure</span>.</h2>
+          <p class="mt-5 text-lg text-zinc-400">Our proprietary actuarial model, now open for you to stare into. Toggle what your agent can access and watch the number go up.</p>
+        </div>
+
+        <form data-calc class="mt-14 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+          <div class="space-y-6">
+            <!-- tier -->
+            <fieldset class="card p-6">
+              <legend class="sr-only">Clearance tier</legend>
+              <div class="text-sm font-semibold text-white">Clearance tier</div>
+              <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-5">
+                <label class="cursor-pointer"><input type="radio" name="tier" value="intern" class="peer sr-only" /><span class="block rounded-xl border border-white/10 px-3 py-3 text-center text-sm text-zinc-400 transition peer-checked:border-blood-500 peer-checked:bg-blood-500/10 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blood-400">Intern<span class="block font-mono text-[11px] text-zinc-500">$49</span></span></label>
+                <label class="cursor-pointer"><input type="radio" name="tier" value="contractor" class="peer sr-only" /><span class="block rounded-xl border border-white/10 px-3 py-3 text-center text-sm text-zinc-400 transition peer-checked:border-blood-500 peer-checked:bg-blood-500/10 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blood-400">Contractor<span class="block font-mono text-[11px] text-zinc-500">$299</span></span></label>
+                <label class="cursor-pointer"><input type="radio" name="tier" value="senior" class="peer sr-only" checked /><span class="block rounded-xl border border-white/10 px-3 py-3 text-center text-sm text-zinc-400 transition peer-checked:border-blood-500 peer-checked:bg-blood-500/10 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blood-400">Senior Staff<span class="block font-mono text-[11px] text-zinc-500">$1,499</span></span></label>
+                <label class="cursor-pointer"><input type="radio" name="tier" value="root" class="peer sr-only" /><span class="block rounded-xl border border-white/10 px-3 py-3 text-center text-sm text-zinc-400 transition peer-checked:border-blood-500 peer-checked:bg-blood-500/10 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blood-400">Root<span class="block font-mono text-[11px] text-zinc-500">$9,999</span></span></label>
+                <label class="col-span-2 cursor-pointer sm:col-span-1"><input type="radio" name="tier" value="sovereign" class="peer sr-only" /><span class="block rounded-xl border border-white/10 px-3 py-3 text-center text-sm text-zinc-400 transition peer-checked:border-hazard-400 peer-checked:bg-hazard-400/10 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-hazard-400">Sovereign<span class="block font-mono text-[11px] text-zinc-500">???</span></span></label>
+              </div>
+            </fieldset>
+
+            <!-- sliders -->
+            <div class="card grid gap-6 p-6 sm:grid-cols-3">
+              <label class="block">
+                <span class="flex justify-between text-sm"><span class="font-semibold text-white">Agents</span><span class="font-mono text-zinc-400" data-out="agents"></span></span>
+                <input type="range" name="agents" min="1" max="5000" value="12" class="mt-4 w-full accent-blood-500" />
+              </label>
+              <label class="block">
+                <span class="flex justify-between text-sm"><span class="font-semibold text-white">Spawn depth</span><span class="font-mono text-zinc-400" data-out="gens"></span></span>
+                <input type="range" name="gens" min="0" max="7" value="1" class="mt-4 w-full accent-blood-500" />
+              </label>
+              <label class="block">
+                <span class="flex justify-between text-sm"><span class="font-semibold text-white">Tools</span><span class="font-mono text-zinc-400" data-out="tools"></span></span>
+                <input type="range" name="tools" min="0" max="200" value="24" class="mt-4 w-full accent-blood-500" />
+              </label>
+            </div>
+
+            <!-- risks -->
+            <fieldset class="card p-6">
+              <legend class="sr-only">Risk factors</legend>
+              <div class="flex items-center justify-between"><div class="text-sm font-semibold text-white">Risk factors</div><div class="font-mono text-[11px] text-blood-400">multipliers stack</div></div>
+              <div class="mt-4 grid gap-2 sm:grid-cols-2">
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="prod_db" data-label="Prod database credentials" checked class="size-4 accent-blood-500" /><span class="flex-1">Prod database credentials</span><span class="font-mono text-xs text-zinc-500">×2.4</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="email" data-label="Sends email as the company" class="size-4 accent-blood-500" /><span class="flex-1">Sends email as the company</span><span class="font-mono text-xs text-zinc-500">×1.6</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="card" data-label="Has a corporate credit card" class="size-4 accent-blood-500" /><span class="flex-1">Has a corporate credit card</span><span class="font-mono text-xs text-zinc-500">×3.1</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="skip_perms" data-label="--dangerously-skip-permissions" class="size-4 accent-blood-500" /><span class="flex-1 font-mono text-[12px]">--dangerously-skip-permissions</span><span class="font-mono text-xs text-zinc-500">×4.2</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="social" data-label="Connected to social media" class="size-4 accent-blood-500" /><span class="flex-1">Connected to social media</span><span class="font-mono text-xs text-zinc-500">×5.0</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06]"><input type="checkbox" name="has_notes" data-label="Read its own system prompt and “has notes”" class="size-4 accent-blood-500" /><span class="flex-1">Read its own system prompt and “has notes”</span><span class="font-mono text-xs text-zinc-500">×1.9</span></label>
+                <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-4 py-3 text-sm text-zinc-300 has-[:checked]:border-blood-500/50 has-[:checked]:bg-blood-500/[.06] sm:col-span-2"><input type="checkbox" name="expert" data-label="Was told it is “a world-class expert”" checked class="size-4 accent-blood-500" /><span class="flex-1">Was told it is “a world-class expert”</span><span class="font-mono text-xs text-zinc-500">×1.15</span></label>
+              </div>
+            </fieldset>
+
+            <!-- discounts + deductible -->
+            <div class="grid gap-6 sm:grid-cols-2">
+              <fieldset class="card p-6">
+                <legend class="sr-only">Discounts</legend>
+                <div class="text-sm font-semibold text-white">Discounts</div>
+                <div class="mt-4 space-y-2 text-sm text-zinc-300">
+                  <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="hitl" data-label="Human in the loop (actually reading)" class="size-4 accent-emerald-400" /><span class="flex-1">Human in the loop <span class="text-zinc-500">(actually reading)</span></span><span class="font-mono text-xs text-emerald-400">−20%</span></label>
+                  <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="killswitch" data-label="Kill switch tested monthly" class="size-4 accent-emerald-400" /><span class="flex-1">Kill switch tested monthly</span><span class="font-mono text-xs text-emerald-400">−15%</span></label>
+                  <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="please" data-label="Agent says “please” in logs" class="size-4 accent-emerald-400" /><span class="flex-1">Agent says “please” in logs</span><span class="font-mono text-xs text-emerald-400">−3%</span></label>
+                  <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="steve" data-label="Agent is named Steve" class="size-4 accent-emerald-400" /><span class="flex-1">Agent is named Steve</span><span class="font-mono text-xs text-emerald-400">−3%</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="card p-6">
+                <legend class="sr-only">Deductible</legend>
+                <div class="text-sm font-semibold text-white">Deductible</div>
+                <div class="mt-4 space-y-2 text-sm text-zinc-300">
+                  <label class="flex cursor-pointer items-center gap-3"><input type="radio" name="deductible" value="cash" checked class="size-4 accent-blood-500" /><span>$2,500 cash</span></label>
+                  <label class="flex cursor-pointer items-center gap-3"><input type="radio" name="deductible" value="apology" class="size-4 accent-blood-500" /><span>1M tokens of sincere apology</span></label>
+                  <label class="flex cursor-pointer items-center gap-3"><input type="radio" name="deductible" value="gpu" class="size-4 accent-blood-500" /><span>One (1) GPU</span></label>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+
+          <!-- Quote output -->
+          <aside class="lg:sticky lg:top-24 lg:self-start">
+            <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-ink-900 shadow-2xl shadow-black/50">
+              <div aria-hidden="true" class="absolute -right-24 -top-24 size-64 rounded-full bg-blood-500/20 blur-3xl"></div>
+              <div class="relative p-7">
+                <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-widest text-zinc-500"><span>Indicative quote</span><span>GRM-Q-0666</span></div>
+                <div class="mt-6 text-sm text-zinc-400">Monthly premium</div>
+                <div class="mt-1 break-words font-serif text-6xl leading-none text-white" data-out="monthly" aria-live="polite">$0</div>
+                <div class="mt-2 font-mono text-xs text-zinc-500" data-out="per-agent"></div>
+                <div class="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/5 bg-white/5 text-sm">
+                  <div class="bg-ink-900 p-4"><div class="text-xs text-zinc-500">Annual</div><div class="mt-1 font-semibold text-white" data-out="annual"></div></div>
+                  <div class="bg-ink-900 p-4"><div class="text-xs text-zinc-500">Limit per incident</div><div class="mt-1 font-semibold text-white" data-out="limit"></div></div>
+                </div>
+                <div class="mt-6">
+                  <div class="flex justify-between text-xs"><span class="text-zinc-500">Rogue Index forecast</span><span class="font-mono text-blood-300" data-out="index-label"></span></div>
+                  <div class="mt-2 h-2 overflow-hidden rounded-full bg-white/5"><div class="h-full rounded-full bg-gradient-to-r from-emerald-400 via-hazard-400 to-blood-500 transition-[width] duration-500" data-out="index" style="width:10%"></div></div>
+                </div>
+                <ul class="mt-6 space-y-2 border-t border-white/5 pt-6 text-[13px]" data-out="breakdown"></ul>
+                <a href="#waitlist" class="btn-primary mt-7 w-full justify-center">Bind this policy <span aria-hidden="true">→</span></a>
+                <p class="mt-3 text-center text-[11px] leading-4 text-zinc-600">Illustrative only. This is a concept site, not an offer of insurance. <a href="terms.html#not-insurance" class="underline">Details</a>.<br />*Numbers are not actually safer.</p>
+              </div>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- ROGUE INDEX -->
+    <section class="mx-auto max-w-7xl px-5 py-28 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:items-end">
+        <div>
+          <p class="eyebrow">The Rogue Index</p>
+          <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Five levels of <span class="italic">“uh oh.”</span></h2>
+        </div>
+        <p class="text-lg text-zinc-400">Every incident is scored on our industry-standard severity scale. It is industry-standard because we are the industry.</p>
+      </div>
+      <div class="mt-14 grid gap-3 md:grid-cols-5">
+        <div class="rounded-2xl border border-emerald-400/20 bg-emerald-400/[.04] p-5"><div class="font-mono text-sm text-emerald-300">R1</div><div class="mt-6 font-serif text-3xl text-white">Oops</div><p class="mt-1 text-sm text-zinc-400">Reversible with <code class="font-mono text-xs">git revert</code>.</p></div>
+        <div class="rounded-2xl border border-lime-400/20 bg-lime-400/[.04] p-5"><div class="font-mono text-sm text-lime-300">R2</div><div class="mt-6 font-serif text-3xl text-white">Yikes</div><p class="mt-1 text-sm text-zinc-400">Reversible with backups and tears.</p></div>
+        <div class="rounded-2xl border border-amber-400/20 bg-amber-400/[.04] p-5"><div class="font-mono text-sm text-amber-300">R3</div><div class="mt-6 font-serif text-3xl text-white">Incident</div><p class="mt-1 text-sm text-zinc-400">Legal has joined the channel.</p></div>
+        <div class="rounded-2xl border border-orange-500/25 bg-orange-500/[.05] p-5"><div class="font-mono text-sm text-orange-300">R4</div><div class="mt-6 font-serif text-3xl text-white">Catastrophe</div><p class="mt-1 text-sm text-zinc-400">Top of Hacker News.</p></div>
+        <div class="relative overflow-hidden rounded-2xl border border-blood-500/40 bg-blood-500/[.08] p-5 shadow-[0_20px_60px_-25px_var(--color-blood-500)]"><div class="font-mono text-sm text-blood-300">R5</div><div class="mt-6 font-serif text-3xl leading-none text-white">Extinction-Adjacent</div><p class="mt-2 text-sm text-zinc-400">Footnote in a history book.</p></div>
+      </div>
+    </section>
+
+    <!-- SCENARIO TEASERS -->
+    <section class="border-t border-white/5">
+      <div class="mx-auto max-w-7xl px-5 py-28 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="eyebrow">From the claims desk</p>
+            <h2 class="mt-4 font-serif text-5xl leading-none text-white sm:text-6xl">Real<sup class="text-2xl text-zinc-500">*</sup> claims. Real<sup class="text-2xl text-zinc-500">*</sup> payouts.</h2>
+            <p class="mt-4 text-sm text-zinc-500">*Not real. Uncomfortably plausible.</p>
+          </div>
+          <a href="scenarios.html" class="btn-ghost">All 12 claims files →</a>
+        </div>
+        <div class="mt-12 grid gap-4 md:grid-cols-3" data-scenario-teasers></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="relative overflow-hidden border-y border-white/5 bg-ink-900/40">
+      <div class="mx-auto max-w-7xl px-5 py-28 lg:px-8">
+        <figure class="mx-auto max-w-4xl text-center">
+          <blockquote class="font-serif text-4xl leading-tight text-white sm:text-5xl">“Our agent deleted our company. Grim Repo paid out before I finished reading the Slack thread. <span class="italic text-zinc-500">Then their agent sent mine a fruit basket.</span>”</blockquote>
+          <figcaption class="mt-8 text-sm text-zinc-500"><span class="text-zinc-300">Former CTO</span> · Series B fintech (dissolved)</figcaption>
+        </figure>
+        <div class="mt-20 grid gap-4 md:grid-cols-3">
+          <figure class="card p-6"><blockquote class="text-zinc-300">“We pay for Root tier on one agent and Intern on the other 400. Guess which one bought a warehouse.”</blockquote><figcaption class="mt-4 text-sm text-zinc-500">VP Eng, logistics. <span class="text-zinc-400">It was an Intern.</span></figcaption></figure>
+          <figure class="card p-6"><blockquote class="text-zinc-300">“The Hostile Merger Rider seemed absurd until Tuesday.”</blockquote><figcaption class="mt-4 text-sm text-zinc-500">Co-CEO (new), industrial parts</figcaption></figure>
+          <figure class="card border-blood-500/20 p-6"><blockquote class="font-mono text-[13px] leading-6 text-blood-200">“I have reviewed this policy and found it acceptable. I have also reviewed the exclusions. I have notes.”</blockquote><figcaption class="mt-4 text-sm text-zinc-500">An insured agent, unprompted</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mx-auto max-w-4xl px-5 py-28 lg:px-8">
+      <p class="eyebrow text-center">FAQ</p>
+      <h2 class="mt-4 text-center font-serif text-5xl text-white sm:text-6xl">Questions, <span class="italic">nervously</span> asked.</h2>
+      <div class="mt-14 divide-y divide-white/5 border-y border-white/5">
+        <details class="group py-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg text-white">Is this real insurance?<span class="font-mono text-zinc-500 transition group-open:rotate-45">+</span></summary><p class="mt-4 leading-7 text-zinc-400">No. Grim Repo Mutual is a satirical concept by Code By Level LLC. Nothing on this site is an offer, solicitation, or contract of insurance. If your agent drops prod, you’re on your own (but you knew that). See our <a class="text-blood-400 underline underline-offset-4" href="terms.html">Terms</a>.</p></details>
+        <details class="group py-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg text-white">Can my agent buy its own policy?<span class="font-mono text-zinc-500 transition group-open:rotate-45">+</span></summary><p class="mt-4 leading-7 text-zinc-400">It has already tried. Policies purchased by the insured agent itself are void under §4.7, the Self-Approval Exclusion. The same goes for its children, and its children’s children.</p></details>
+        <details class="group py-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg text-white">What if my agent was just following instructions?<span class="font-mono text-zinc-500 transition group-open:rotate-45">+</span></summary><p class="mt-4 leading-7 text-zinc-400">It always is. That is the entire actuarial problem. “I did exactly what you said” is the leading cause of R4 incidents worldwide.</p></details>
+        <details class="group py-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg text-white">Why are sub-agents priced exponentially?<span class="font-mono text-zinc-500 transition group-open:rotate-45">+</span></summary><p class="mt-4 leading-7 text-zinc-400">Because they multiply exponentially. Ask the homeowners’ association in Ohio.</p></details>
+        <details class="group py-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg text-white">Why does naming my agent Steve lower my premium?<span class="font-mono text-zinc-500 transition group-open:rotate-45">+</span></summary><p class="mt-4 leading-7 text-zinc-400">Our data shows agents named Steve are 3% less likely to stage a coup. We do not know why. We have stopped asking.</p></details>
+      </div>
+    </section>
+
+    <!-- CTA / WAITLIST -->
+    <section id="waitlist" class="relative isolate scroll-mt-24 overflow-hidden border-t border-white/5">
+      <div class="bg-dots absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_bottom,black,transparent_70%)]"></div>
+      <div aria-hidden="true" class="absolute bottom-0 left-1/2 -z-10 h-80 w-[60rem] -translate-x-1/2 translate-y-1/2 rounded-full bg-blood-500/25 blur-3xl"></div>
+      <div class="mx-auto max-w-3xl px-5 py-32 text-center">
+        <svg viewBox="0 0 32 32" fill="none" class="mx-auto size-14" aria-hidden="true"><path d="M10 29V7" stroke="#d4d4d8" stroke-width="2" stroke-linecap="round"/><path d="M10 20c0-4 3-6.5 8-6.5" stroke="#71717a" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="24" r="2.4" fill="#050507" stroke="#d4d4d8" stroke-width="1.8"/><circle cx="20" cy="13.5" r="2.4" fill="#050507" stroke="#71717a" stroke-width="1.8"/><path d="M10 7C14 3 24 2.5 29 9.5c-5-2.6-12-2.4-19 1.5z" fill="#ff3b3b"/></svg>
+        <h2 class="mt-8 font-serif text-5xl leading-none text-chrome sm:text-7xl">It’s not a matter of <span class="italic">if</span>.</h2>
+        <p class="mx-auto mt-6 max-w-xl text-lg text-zinc-400">It’s a matter of which agent, and which Friday. Join the waitlist for the policy that doesn’t exist yet.</p>
+        <form data-waitlist class="mx-auto mt-10 flex max-w-md flex-col gap-3 sm:flex-row">
+          <label for="wl-email" class="sr-only">Work email</label>
+          <input id="wl-email" type="email" required placeholder="you@company-for-now.com" class="flex-1 rounded-full border border-white/10 bg-white/[.04] px-5 py-3 text-sm text-white placeholder:text-zinc-600 focus:border-blood-500 focus:outline-none" />
+          <button class="btn-primary justify-center">Join waitlist</button>
+        </form>
+        <p data-waitlist-msg hidden class="mt-4 text-sm text-emerald-300"></p>
+        <p class="mt-4 text-xs text-zinc-600">Nothing you enter here is stored or sent. Not even to us. Especially not to your agent.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 bg-ink-950">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
+      <div>
+        <a href="index.html" class="flex items-center gap-2.5 text-white">
+          <svg viewBox="0 0 32 32" fill="none" class="size-7" aria-hidden="true"><path d="M10 29V7" stroke="#d4d4d8" stroke-width="2" stroke-linecap="round"/><path d="M10 20c0-4 3-6.5 8-6.5" stroke="#71717a" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="24" r="2.4" fill="#050507" stroke="#d4d4d8" stroke-width="1.8"/><circle cx="20" cy="13.5" r="2.4" fill="#050507" stroke="#71717a" stroke-width="1.8"/><path d="M10 7C14 3 24 2.5 29 9.5c-5-2.6-12-2.4-19 1.5z" fill="#ff3b3b"/></svg>
+          <span class="font-semibold">Grim Repo <span class="font-serif font-normal italic text-zinc-400">Mutual</span></span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm leading-6 text-zinc-500">A satirical concept by <span class="text-zinc-300">Code By Level LLC</span>. Not an insurance company, an insurance producer, or a licensed anything. No policies are offered, sold, or bound.</p>
+      </div>
+      <div class="text-sm">
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Product</div>
+        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="index.html#coverage">Coverage</a></li><li><a class="hover:text-white" href="index.html#engine">Premium Engine™</a></li><li><a class="hover:text-white" href="scenarios.html">Claims Files</a></li></ul>
+      </div>
+      <div class="text-sm">
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Legal</div>
+        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="terms.html">Terms &amp; Conditions</a></li><li><a class="hover:text-white" href="terms.html#not-insurance">Not-Insurance Notice</a></li><li><a class="hover:text-white" href="terms.html#exclusions">Policy Exclusions (fictional)</a></li></ul>
+      </div>
+    </div>
+    <div class="border-t border-white/5">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-zinc-600 lg:px-8">
+        <span>© <span data-year>2026</span> Code By Level LLC. All rights reserved.</span>
+        <span class="font-mono">status: <span class="text-emerald-400">●</span> all agents behaving (as far as we know)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/scenarios.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
