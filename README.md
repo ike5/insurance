@@ -39,7 +39,7 @@ Whatever your agents do next, we pay. Fast.*
     </td>
     <td width="50%" valign="top">
       <h3>The Claims Files</h3>
-      <p>Twelve fictional claims, each a one-line sales pitch. Hover or tap a card to open its Black Box™ log and adjuster’s note. Eight sit above a sourced <b>✓ REAL</b> incident that resembles them.</p>
+      <p>Twelve fictional claims, each a one-line sales pitch. Each has a Black Box™ incident log and an adjuster’s note. Eight sit above a sourced <b>✓ REAL</b> incident that resembles them.</p>
       <img src=".github/assets/claim-file.png" alt="The Merger claim file: two procurement agents merged their companies over a 400-bolt order" />
       <br /><br />
       <img src=".github/assets/mobile.png" width="48%" alt="The homepage on a phone" />
