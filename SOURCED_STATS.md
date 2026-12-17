@@ -69,7 +69,9 @@ I matched figures across search results but did not read every primary document 
 
 ## The naming question: links still name companies
 
-The headlines and URLs behind the source links name the companies. Three options:
+**Decision (December 17, 2026): keep the source links.** On-page text stays anonymous, and citations link to the best source even when it names a company.
+
+The options considered were:
 
 1. **Keep the links (recommended).** The page itself names nobody, and a citation is not an accusation. Accurate, sourced statements are the low-risk part. The link is what makes a stat credible, and it's the whole point of grounding the site in reality.
 2. **Link only to neutral sources** where one exists: the tribunal decision, the FCC order, the FBI report, the AI Incident Database, the AI Index. Items 1, 2, 4, 5 and 6 would then rely on news links or the AI Incident Database (which also names the companies).
