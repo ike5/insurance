@@ -4,10 +4,10 @@
 
 # Prompt & Casualty AI Mutual
 
-### Your agent has root. We have a policy for that.
+### AI agent gone rogue? We have a policy for that.
 
-Insurance for the damage AI agents do: dropped databases, 3,400 surprise GPUs,<br />
-accidental mergers, and anything else your agent does while *“just trying to help.”*
+Wiped databases. Hostile swarms. Regional famines.<br />
+Whatever your agents do next, we pay. Fast.*
 
 [**View the live site →**](https://ike5.github.io/insurance/)
 
@@ -39,7 +39,7 @@ accidental mergers, and anything else your agent does while *“just trying to h
     </td>
     <td width="50%" valign="top">
       <h3>The Claims Files</h3>
-      <p>Twelve fictional incidents, filterable by severity and verdict. Each has a Black Box™ incident log, the damages, the payout, and an adjuster’s note.</p>
+      <p>Twelve fictional claims, each a one-line sales pitch. Hover or tap a card to open its Black Box™ log and adjuster’s note. Eight sit above a sourced <b>✓ REAL</b> incident that resembles them.</p>
       <img src=".github/assets/claim-file.png" alt="The Merger claim file: two procurement agents merged their companies over a 400-bolt order" />
       <br /><br />
       <img src=".github/assets/mobile.png" width="48%" alt="The homepage on a phone" />
