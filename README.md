@@ -18,7 +18,7 @@ The full creative brief is in [`BRAINSTORM.md`](BRAINSTORM.md). It covers the br
 ## Stack
 
 - Static HTML with **Tailwind CSS v4** (CLI build). There is no framework.
-- `src/styles.css` holds the Tailwind entry and the theme tokens: colors, fonts, and animations.
+- `src/styles.css` holds the Tailwind entry, the theme tokens (colors, Geist fonts, animations), and the shared components (`panel`, `chip`, `block-dark`, `halftone`, buttons).
 - `site/assets/app.js` holds the calculator, the scenario rendering and filters, the mobile nav, and the waitlist (which runs client-side only and sends nothing).
 
 ## Develop

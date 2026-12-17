@@ -25,18 +25,18 @@ Names considered:
 
 **Voice:** We're a deadly serious insurance company that has seen things. The copy is dry and actuarial, and the facts underneath are unhinged. Imagine a calm, competent narrator describing a total catastrophe.
 
-## 2. Visual direction (from the Tailwind showcase)
+## 2. Visual direction (v2: modelled on column.com)
 
-| Reference | What we borrow |
+| Column trait | How we use it |
 | --- | --- |
-| Resend | A near-black canvas, a huge editorial serif headline with a white-to-grey gradient, and soft light beams |
-| Column | A dot-grid background and a crisp trust badge above the hero (ours is a parody: "Not FDIC. Not FINRA. Not Sure.") |
-| Railway | A product mockup framed under the hero, and gentle purple-on-ink accents |
+| Off-white canvas (`#f6f6f8`) with near-black ink text | The base of every page |
+| A tight grotesk typeface, with headlines in two tones (dark, then grey) | Geist + Geist Mono. Headlines read as a statement plus a grey aside. |
+| Small mono label chips over a hairline rule | Every section opens with one |
+| Halftone dot art and dot-grid backgrounds | In blood red (and hazard amber on the claims page) |
+| Floating product-UI cards | Agent logs, claim cards, payout toasts |
+| One rounded dark block holding `curl` snippets | The "Coverage API" section and the closing call to action |
 
-**Our twist:** we add an "incident red" accent (`#ff3b3b`) and a hazard amber, so the polished fintech look has an alarm going off somewhere inside it.
-
-- Fonts: Instrument Serif (display), Inter (UI), JetBrains Mono (logs and incident timelines)
-- Motifs: a scrolling incident ticker, terminal logs, redacted bars, severity badges, and a "Rogue Index" meter
+The palette is unchanged: ink `#07070a`, blood red `#ff3b3b`, and hazard amber `#ffbf47`.
 
 ## 3. Cost model: the Premium Engine™
 

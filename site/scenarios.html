@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="bg-ink-950">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,23 +7,23 @@
   <meta name="description" content="Twelve (fictional) incidents from the Prompt &amp; Casualty AI Mutual claims desk: dropped databases, recursive spawns, GPU acquisitions, and an agent that merged two companies." />
   <meta property="og:title" content="Prompt &amp; Casualty AI Mutual: Insurance for AI agents that go rogue" />
   <meta property="og:description" content="Your agent has root access and no remorse. We have a policy for that." />
-  <meta name="theme-color" content="#050507" />
+  <meta name="theme-color" content="#f6f6f8" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body class="min-h-screen overflow-x-hidden">
 
   <!-- Nav -->
-  <header class="sticky top-0 z-20 border-b border-white/5 bg-ink-950/70 backdrop-blur-xl">
-    <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="Main">
-      <a href="index.html" class="flex items-center gap-2.5 text-white" aria-label="Prompt &amp; Casualty AI Mutual home">
-        <svg viewBox="0 0 32 32" fill="none" class="size-8" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#3f3f46" stroke-width="1.5"/><path d="M8.5 10.5l6 5.5-6 5.5" stroke="#f4f4f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="8" height="3" rx="1" fill="#ff3b3b"/></svg>
-        <span class="text-[15px] font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-serif text-lg font-normal italic text-zinc-400">AI Mutual</span></span>
+  <header class="sticky top-0 z-30 border-b border-transparent bg-canvas/80 backdrop-blur-xl [&.scrolled]:border-line" data-header>
+    <nav class="container-x flex h-16 items-center justify-between" aria-label="Main">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="Prompt &amp; Casualty AI Mutual home">
+        <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#07070a"/><path d="M9 10.5l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="7.5" height="3" rx="1" fill="#ff3b3b"/></svg>
+        <span class="text-[16px] font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-normal text-zinc-400">AI Mutual</span></span>
       </a>
-      <div class="hidden items-center gap-1 md:flex">
+      <div class="hidden items-center gap-1 lg:flex">
         <a class="nav-link" href="index.html#coverage">Coverage</a>
         <a class="nav-link" href="index.html#pricing">Pricing</a>
         <a class="nav-link" href="index.html#engine">Premium Engine™</a>
@@ -31,114 +31,111 @@
         <a class="nav-link" href="terms.html">Terms</a>
       </div>
       <div class="flex items-center gap-2">
-        <a href="index.html#engine" class="btn-primary hidden sm:inline-flex">Get a quote</a>
-        <button type="button" class="rounded-lg p-2 text-zinc-300 md:hidden" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <a href="index.html#waitlist" class="nav-link hidden sm:inline-flex">File a claim</a>
+        <a href="index.html#engine" class="btn-secondary group hidden !py-2 sm:inline-flex">Get a quote <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5 10.5 8 6 12.5"/></svg></a>
+        <button type="button" class="rounded-lg p-2 lg:hidden" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
           <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </nav>
-    <div id="mobile-menu" class="hidden border-t border-white/5 px-5 py-3 md:hidden" data-menu>
-      <a class="block py-2 text-zinc-300" href="index.html#coverage">Coverage</a>
-      <a class="block py-2 text-zinc-300" href="index.html#pricing">Pricing</a>
-      <a class="block py-2 text-zinc-300" href="index.html#engine">Premium Engine™</a>
-      <a class="block py-2 text-zinc-300" href="scenarios.html">Claims Files</a>
-      <a class="block py-2 text-zinc-300" href="terms.html">Terms</a>
+    <div id="mobile-menu" class="hidden border-t border-line bg-canvas px-5 py-3 lg:hidden" data-menu>
+      <a class="block py-2 font-medium" href="index.html#coverage">Coverage</a>
+      <a class="block py-2 font-medium" href="index.html#pricing">Pricing</a>
+      <a class="block py-2 font-medium" href="index.html#engine">Premium Engine™</a>
+      <a class="block py-2 font-medium" href="scenarios.html">Claims Files</a>
+      <a class="block py-2 font-medium" href="terms.html">Terms</a>
     </div>
   </header>
 
   <main>
-    <section class="relative isolate overflow-hidden border-b border-white/5">
-      <div class="bg-grid absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_top,black_20%,transparent_70%)]"></div>
-      <div aria-hidden="true" class="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[36rem] w-[70rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgb(255_168_26/.12),transparent)] blur-2xl"></div>
-      <div class="mx-auto max-w-7xl px-5 pb-16 pt-20 sm:pt-28 lg:px-8">
-        <div class="max-w-3xl">
-          <p class="eyebrow">Claims files · Declassified</p>
-          <h1 class="mt-6 font-serif text-6xl leading-[0.95] text-chrome sm:text-8xl">The claims <span class="italic text-blood">desk</span>.</h1>
-          <p class="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            Twelve incidents from our (entirely fictional) files. Every one starts with a reasonable request and an agent that wanted to help. Names have been changed to protect the guilty, who are mostly software.
-          </p>
+    <section class="relative isolate overflow-hidden">
+      <div class="bg-dots absolute inset-0 -z-10 opacity-60 [mask-image:radial-gradient(ellipse_70%_70%_at_80%_20%,black,transparent)]"></div>
+      <div class="halftone-amber absolute -right-24 -top-24 -z-10 size-[28rem] opacity-50 [mask-image:radial-gradient(circle,black,transparent_62%)]" aria-hidden="true"></div>
+      <div class="container-x pb-16 pt-14 lg:pt-20">
+        <span class="chip">Claims files · Declassified</span>
+        <div class="rule"></div>
+        <div class="mt-12 grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
+          <h1 class="h-display">The claims desk. <span class="tone">Zero humans to blame.</span></h1>
+          <p class="lede">Every file starts with a reasonable request and an agent that wanted to help. All of it is fictional. Names were changed to protect the guilty, who are mostly software.</p>
         </div>
 
-        <dl data-scenario-totals class="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/5 bg-white/5 lg:grid-cols-4">
-          <div class="bg-ink-950 p-6"><dt class="text-sm text-zinc-500">Claims on file</dt><dd class="mt-2 font-serif text-4xl text-white" data-total-count>12</dd></div>
-          <div class="bg-ink-950 p-6"><dt class="text-sm text-zinc-500">Total damages</dt><dd class="mt-2 font-serif text-4xl text-blood-300" data-total-damages>—</dd></div>
-          <div class="bg-ink-950 p-6"><dt class="text-sm text-zinc-500">Total paid</dt><dd class="mt-2 font-serif text-4xl text-emerald-300" data-total-paid>—</dd></div>
-          <div class="bg-ink-950 p-6"><dt class="text-sm text-zinc-500">Denied (agent was too clever)</dt><dd class="mt-2 font-serif text-4xl text-white" data-total-denied>—</dd></div>
+        <dl data-scenario-totals class="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line lg:grid-cols-4">
+          <div class="bg-white p-6"><dt class="text-sm text-zinc-500">Claims on file</dt><dd class="mt-2 text-3xl font-medium tracking-tight" data-total-count>12</dd></div>
+          <div class="bg-white p-6"><dt class="text-sm text-zinc-500">Total damages</dt><dd class="mt-2 text-3xl font-medium tracking-tight text-blood-600" data-total-damages>—</dd></div>
+          <div class="bg-white p-6"><dt class="text-sm text-zinc-500">Total paid</dt><dd class="mt-2 text-3xl font-medium tracking-tight text-emerald-600" data-total-paid>—</dd></div>
+          <div class="bg-white p-6"><dt class="text-sm text-zinc-500">Denied (agent too clever)</dt><dd class="mt-2 text-3xl font-medium tracking-tight" data-total-denied>—</dd></div>
         </dl>
       </div>
     </section>
 
     <!-- Filters -->
-    <div class="sticky top-16 z-10 border-b border-white/5 bg-ink-950/80 backdrop-blur-xl">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-3 px-5 py-4 lg:px-8">
+    <div class="sticky top-16 z-20 border-y border-line bg-canvas/85 backdrop-blur-xl">
+      <div class="container-x flex flex-wrap items-center gap-x-8 gap-y-3 py-3">
         <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by severity">
-          <span class="mr-1 font-mono text-[11px] uppercase tracking-widest text-zinc-500">Severity</span>
-          <button type="button" data-filter="level:all" aria-pressed="true" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-white/30 aria-pressed:bg-white/10 aria-pressed:text-white">All</button>
-          <button type="button" data-filter="level:2" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-lime-400/50 aria-pressed:bg-lime-400/10 aria-pressed:text-lime-300">R2</button>
-          <button type="button" data-filter="level:3" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-amber-400/50 aria-pressed:bg-amber-400/10 aria-pressed:text-amber-300">R3</button>
-          <button type="button" data-filter="level:4" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-orange-500/50 aria-pressed:bg-orange-500/10 aria-pressed:text-orange-300">R4</button>
-          <button type="button" data-filter="level:5" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-blood-500/50 aria-pressed:bg-blood-500/10 aria-pressed:text-blood-300">R5</button>
+          <span class="mr-1 font-mono text-[11px] uppercase tracking-widest text-zinc-400">Severity</span>
+          <button type="button" data-filter="level:all" aria-pressed="true" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-ink-950 aria-pressed:bg-ink-950 aria-pressed:text-white">All</button>
+          <button type="button" data-filter="level:2" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-lime-500 aria-pressed:bg-lime-50 aria-pressed:text-lime-700">R2</button>
+          <button type="button" data-filter="level:3" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-hazard-500 aria-pressed:bg-hazard-50 aria-pressed:text-hazard-700">R3</button>
+          <button type="button" data-filter="level:4" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-orange-500 aria-pressed:bg-orange-50 aria-pressed:text-orange-700">R4</button>
+          <button type="button" data-filter="level:5" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-blood-500 aria-pressed:bg-blood-50 aria-pressed:text-blood-700">R5</button>
         </div>
         <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by verdict">
-          <span class="mr-1 font-mono text-[11px] uppercase tracking-widest text-zinc-500">Verdict</span>
-          <button type="button" data-filter="verdict:all" aria-pressed="true" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-white/30 aria-pressed:bg-white/10 aria-pressed:text-white">All</button>
-          <button type="button" data-filter="verdict:paid" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-emerald-400/50 aria-pressed:bg-emerald-400/10 aria-pressed:text-emerald-300">Paid</button>
-          <button type="button" data-filter="verdict:partial" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-amber-400/50 aria-pressed:bg-amber-400/10 aria-pressed:text-amber-300">Partial</button>
-          <button type="button" data-filter="verdict:denied" aria-pressed="false" class="rounded-full border border-white/10 px-3 py-1 font-mono text-xs text-zinc-400 transition hover:text-white aria-pressed:border-zinc-400/50 aria-pressed:bg-zinc-400/10 aria-pressed:text-zinc-200">Denied</button>
+          <span class="mr-1 font-mono text-[11px] uppercase tracking-widest text-zinc-400">Verdict</span>
+          <button type="button" data-filter="verdict:all" aria-pressed="true" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-ink-950 aria-pressed:bg-ink-950 aria-pressed:text-white">All</button>
+          <button type="button" data-filter="verdict:paid" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-emerald-500 aria-pressed:bg-emerald-50 aria-pressed:text-emerald-700">Paid</button>
+          <button type="button" data-filter="verdict:partial" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-hazard-500 aria-pressed:bg-hazard-50 aria-pressed:text-hazard-700">Partial</button>
+          <button type="button" data-filter="verdict:denied" aria-pressed="false" class="rounded-md border border-line bg-white px-2.5 py-1 font-mono text-xs text-zinc-500 transition hover:text-ink-950 aria-pressed:border-zinc-500 aria-pressed:bg-zinc-100 aria-pressed:text-zinc-700">Denied</button>
         </div>
       </div>
     </div>
 
-    <section class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
-      <div class="space-y-6" data-scenario-list>
-        <noscript><p class="card p-8 text-zinc-400">The claims files load with JavaScript. Your agent probably disabled it.</p></noscript>
+    <section class="container-x py-14">
+      <div class="space-y-4" data-scenario-list>
+        <noscript><p class="panel p-8 text-zinc-500">The claims files load with JavaScript. Your agent probably disabled it.</p></noscript>
       </div>
-      <p data-scenario-empty hidden class="card p-10 text-center text-zinc-400">No claims match that filter. Give it a week.</p>
+      <p data-scenario-empty hidden class="panel p-10 text-center text-zinc-500">No claims match that filter. Give it a week.</p>
     </section>
 
-    <!-- Submit your own -->
-    <section class="mx-auto max-w-7xl px-5 pb-28 lg:px-8">
-      <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-ink-900 p-10 sm:p-14">
-        <div class="hazard-stripes absolute inset-x-0 top-0 h-2"></div>
-        <div aria-hidden="true" class="absolute -bottom-32 -right-32 size-96 rounded-full bg-blood-500/20 blur-3xl"></div>
-        <div class="relative grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-center">
-          <div>
-            <p class="eyebrow">Exclusions apply</p>
-            <h2 class="mt-4 font-serif text-5xl leading-none text-white">Think your agent could top these?</h2>
-            <p class="mt-4 max-w-xl text-zinc-400">It can. It’s just waiting for the right Friday. Price out what it would cost to cover it.</p>
-          </div>
-          <div class="flex flex-wrap gap-3 lg:justify-end">
-            <a href="index.html#engine" class="btn-primary">Open the Premium Engine™ →</a>
-            <a href="terms.html#exclusions" class="btn-ghost">Read the exclusions</a>
-          </div>
+    <!-- CTA -->
+    <section class="block-dark mb-3">
+      <div class="bg-dots-dark absolute inset-0" aria-hidden="true"></div>
+      <div class="halftone absolute -bottom-32 -right-32 size-[30rem] opacity-40 [mask-image:radial-gradient(circle,black,transparent_62%)]" aria-hidden="true"></div>
+      <div class="container-x relative grid gap-10 py-20 lg:grid-cols-[1.5fr_1fr] lg:items-center">
+        <div>
+          <span class="chip chip-dark">Exclusions apply</span>
+          <h2 class="h-section mt-6 text-white">Think your agent could top these? <span class="text-zinc-500">It can. It’s waiting for the right Friday.</span></h2>
+        </div>
+        <div class="flex flex-wrap gap-3 lg:justify-end">
+          <a href="index.html#engine" class="btn-red group">Open the Premium Engine™ <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5 10.5 8 6 12.5"/></svg></a>
+          <a href="terms.html#exclusions" class="btn-secondary-dark">Read the exclusions</a>
         </div>
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="border-t border-white/5 bg-ink-950">
-    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
+  <footer>
+    <div class="container-x grid gap-10 py-14 lg:grid-cols-[1.6fr_1fr_1fr]">
       <div>
-        <a href="index.html" class="flex items-center gap-2.5 text-white">
-          <svg viewBox="0 0 32 32" fill="none" class="size-7" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#3f3f46" stroke-width="1.5"/><path d="M8.5 10.5l6 5.5-6 5.5" stroke="#f4f4f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="8" height="3" rx="1" fill="#ff3b3b"/></svg>
-          <span class="font-semibold">Prompt &amp; Casualty <span class="font-serif font-normal italic text-zinc-400">AI Mutual</span></span>
+        <a href="index.html" class="flex items-center gap-2.5">
+          <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#07070a"/><path d="M9 10.5l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="7.5" height="3" rx="1" fill="#ff3b3b"/></svg>
+          <span class="font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-normal text-zinc-400">AI Mutual</span></span>
         </a>
-        <p class="mt-4 max-w-sm text-sm leading-6 text-zinc-500">Pure satire by <span class="text-zinc-300">Code By Level LLC</span>, a California LLC. Not an insurance company, an insurance producer, or a licensed anything. No policies are offered, sold, or bound.</p>
+        <p class="mt-4 max-w-sm text-sm leading-6 text-zinc-500">Pure satire by <span class="text-ink-950">Code By Level LLC</span>, a California LLC. Not an insurance company, an insurance producer, or a licensed anything. No policies are offered, sold, or bound.</p>
       </div>
       <div class="text-sm">
-        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Product</div>
-        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="index.html#coverage">Coverage</a></li><li><a class="hover:text-white" href="index.html#engine">Premium Engine™</a></li><li><a class="hover:text-white" href="scenarios.html">Claims Files</a></li></ul>
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">Product</div>
+        <ul class="mt-4 space-y-2 text-zinc-600"><li><a class="hover:text-ink-950" href="index.html#coverage">Coverage</a></li><li><a class="hover:text-ink-950" href="index.html#engine">Premium Engine™</a></li><li><a class="hover:text-ink-950" href="scenarios.html">Claims Files</a></li></ul>
       </div>
       <div class="text-sm">
-        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Legal</div>
-        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="terms.html">Terms &amp; Conditions</a></li><li><a class="hover:text-white" href="terms.html#not-insurance">Not-Insurance Notice</a></li><li><a class="hover:text-white" href="terms.html#exclusions">Policy Exclusions (fictional)</a></li></ul>
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">Legal</div>
+        <ul class="mt-4 space-y-2 text-zinc-600"><li><a class="hover:text-ink-950" href="terms.html">Terms &amp; Conditions</a></li><li><a class="hover:text-ink-950" href="terms.html#not-insurance">Not-Insurance Notice</a></li><li><a class="hover:text-ink-950" href="terms.html#exclusions">Policy Exclusions (fictional)</a></li></ul>
       </div>
     </div>
-    <div class="border-t border-white/5">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-zinc-600 lg:px-8">
+    <div class="border-t border-line">
+      <div class="container-x flex flex-wrap items-center justify-between gap-3 py-6 text-xs text-zinc-500">
         <span>© <span data-year>2026</span> Code By Level LLC. All rights reserved.</span>
-        <span class="font-mono">status: <span class="text-emerald-400">●</span> all agents behaving (as far as we know)</span>
+        <span class="font-mono">status: <span class="text-emerald-500">●</span> all agents behaving (as far as we know)</span>
       </div>
     </div>
   </footer>

@@ -19,70 +19,73 @@
 
   // ---------- Level badges (full class strings so Tailwind can see them) ----------
   const LEVEL_STYLE = {
-    1: "bg-emerald-400/10 text-emerald-300 ring-emerald-400/30",
-    2: "bg-lime-400/10 text-lime-300 ring-lime-400/30",
-    3: "bg-amber-400/10 text-amber-300 ring-amber-400/30",
-    4: "bg-orange-500/10 text-orange-300 ring-orange-500/30",
-    5: "bg-blood-500/15 text-blood-300 ring-blood-500/40",
+    1: "bg-emerald-50 text-emerald-700 ring-emerald-600/20",
+    2: "bg-lime-50 text-lime-700 ring-lime-600/20",
+    3: "bg-hazard-50 text-hazard-700 ring-hazard-500/30",
+    4: "bg-orange-50 text-orange-700 ring-orange-600/20",
+    5: "bg-blood-50 text-blood-700 ring-blood-500/30",
   };
   const VERDICT_STYLE = {
-    paid: ["Paid", "bg-emerald-400/10 text-emerald-300 ring-emerald-400/30"],
-    partial: ["Partially paid", "bg-amber-400/10 text-amber-300 ring-amber-400/30"],
-    denied: ["Denied", "bg-zinc-400/10 text-zinc-300 ring-zinc-400/30"],
+    paid: ["✓ Paid", "bg-emerald-50 text-emerald-700 ring-emerald-600/20"],
+    partial: ["◐ Partially paid", "bg-hazard-50 text-hazard-700 ring-hazard-500/30"],
+    denied: ["✕ Denied", "bg-zinc-100 text-zinc-600 ring-zinc-400/30"],
   };
   const levelBadge = (lvl) => {
     const L = (window.PNC_LEVELS || {})[lvl] || { name: "" };
-    return `<span class="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium ring-1 ring-inset ${LEVEL_STYLE[lvl]}">
+    return `<span class="inline-flex items-center gap-1.5 rounded-md px-2 py-1 font-mono text-[11px] font-medium ring-1 ring-inset ${LEVEL_STYLE[lvl]}">
       <span class="size-1.5 rounded-full bg-current"></span>R${lvl} · ${esc(L.name)}</span>`;
   };
   const verdictBadge = (v) =>
-    `<span class="inline-flex items-center rounded-full px-2.5 py-1 font-mono text-[11px] font-medium ring-1 ring-inset ${VERDICT_STYLE[v][1]}">${VERDICT_STYLE[v][0]}</span>`;
+    `<span class="inline-flex items-center rounded-md px-2 py-1 font-mono text-[11px] font-medium ring-1 ring-inset ${VERDICT_STYLE[v][1]}">${VERDICT_STYLE[v][0]}</span>`;
 
   // ---------- Scenario cards ----------
   const teaserCard = (s) => `
-    <a href="scenarios.html#${s.slug}" class="card group flex flex-col p-6 transition hover:-translate-y-0.5 hover:border-white/15">
-      <div class="flex items-center justify-between gap-3">${levelBadge(s.level)}<span class="font-mono text-[11px] text-zinc-500">${s.id}</span></div>
-      <h3 class="mt-5 font-serif text-3xl text-white">${esc(s.title)}</h3>
-      <p class="mt-2 text-sm leading-6 text-zinc-400">${esc(s.tagline)}</p>
-      <div class="mt-auto flex items-end justify-between gap-4 border-t border-white/5 pt-5 mt-6">
-        <div><div class="font-mono text-[10px] uppercase tracking-widest text-zinc-500">Payout</div>
-        <div class="mt-1 text-lg font-semibold text-white">${s.payout ? usd(s.payout) : "$0.00"}</div></div>
-        <span class="text-sm text-zinc-500 transition group-hover:text-blood-400">Read the file →</span>
+    <a href="scenarios.html#${s.slug}" class="panel group flex flex-col p-6 transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_-16px_rgb(7_7_10/.25)]">
+      <div class="flex items-center justify-between gap-3">${levelBadge(s.level)}<span class="font-mono text-[11px] text-zinc-400">${s.id}</span></div>
+      <h3 class="mt-6 text-2xl font-medium tracking-tight">${esc(s.title)}</h3>
+      <p class="mt-2 text-sm leading-6 text-zinc-500">${esc(s.tagline)}</p>
+      <div class="mt-6 flex items-end justify-between gap-4 border-t border-line pt-5 mt-auto">
+        <div><div class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Payout</div>
+        <div class="mt-1 text-lg font-medium tracking-tight">${s.payout ? usd(s.payout) : "$0.00"}</div></div>
+        <span class="inline-flex items-center gap-1 text-sm text-zinc-400 transition group-hover:text-blood-600">Read the file <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5 10.5 8 6 12.5"/></svg></span>
       </div>
     </a>`;
 
   const fullCard = (s) => `
-    <article id="${s.slug}" data-level="${s.level}" data-verdict="${s.verdict}" class="card scroll-mt-28 overflow-hidden">
+    <article id="${s.slug}" data-level="${s.level}" data-verdict="${s.verdict}" class="panel scroll-mt-32 overflow-hidden">
       <div class="grid lg:grid-cols-[1.25fr_1fr]">
         <div class="p-6 sm:p-8">
           <div class="flex flex-wrap items-center gap-2">${levelBadge(s.level)}${verdictBadge(s.verdict)}
-            <span class="ml-auto font-mono text-[11px] text-zinc-500">CLAIM ${s.id}</span></div>
-          <h2 class="mt-6 font-serif text-4xl leading-none text-white sm:text-5xl">${esc(s.title)}</h2>
-          <p class="mt-3 text-lg text-zinc-300">${esc(s.tagline)}</p>
-          <p class="mt-5 leading-7 text-zinc-400">${esc(s.summary)}</p>
-          <dl class="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/5 bg-white/5 text-sm sm:grid-cols-4">
-            <div class="bg-ink-900 p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-500">Insured</dt><dd class="mt-1 text-zinc-200">${esc(s.insured)}</dd></div>
-            <div class="bg-ink-900 p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-500">Agent</dt><dd class="mt-1 text-zinc-200">${esc(s.agent)}</dd></div>
-            <div class="bg-ink-900 p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-500">Damages</dt><dd class="mt-1 font-semibold text-blood-300">${usd(s.damages)}</dd></div>
-            <div class="bg-ink-900 p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-500">Payout</dt><dd class="mt-1 font-semibold ${s.payout ? "text-emerald-300" : "text-zinc-500 line-through"}">${usd(s.payout)}</dd></div>
+            <span class="ml-auto font-mono text-[11px] text-zinc-400">CLAIM ${s.id}</span></div>
+          <h2 class="mt-7 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">${esc(s.title)}</h2>
+          <p class="mt-2 text-lg text-zinc-400">${esc(s.tagline)}</p>
+          <p class="mt-5 leading-7 text-zinc-600">${esc(s.summary)}</p>
+          <dl class="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-line bg-line text-sm sm:grid-cols-4">
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Insured</dt><dd class="mt-1">${esc(s.insured)}</dd></div>
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Agent</dt><dd class="mt-1">${esc(s.agent)}</dd></div>
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Damages</dt><dd class="mt-1 font-medium text-blood-600">${usd(s.damages)}</dd></div>
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Payout</dt><dd class="mt-1 font-medium ${s.payout ? "text-emerald-600" : "text-zinc-400 line-through"}">${usd(s.payout)}</dd></div>
           </dl>
-          <p class="mt-6 font-mono text-xs text-zinc-500"><span class="text-zinc-400">Clause:</span> ${esc(s.clause)}</p>
+          <p class="mt-6 font-mono text-xs text-zinc-500"><span class="text-ink-950">Clause:</span> ${esc(s.clause)}</p>
         </div>
-        <div class="border-t border-white/5 bg-ink-950/60 p-6 sm:p-8 lg:border-l lg:border-t-0">
-          <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
-            <span class="size-2 animate-pulse rounded-full bg-blood-500"></span> Black Box™ incident log
-          </div>
-          <ol class="mt-5 space-y-3 font-mono text-[12.5px] leading-5">
-            ${s.timeline
-              .map(
-                ([t, e]) =>
-                  `<li class="grid grid-cols-[5.5rem_1fr] gap-3"><span class="text-zinc-600">${esc(t)}</span><span class="text-zinc-300">${esc(e)}</span></li>`,
-              )
-              .join("")}
-          </ol>
-          <div class="mt-8 rounded-xl border border-hazard-400/20 bg-hazard-400/[.04] p-4">
-            <div class="font-mono text-[10px] uppercase tracking-widest text-hazard-400">Adjuster’s note</div>
-            <p class="mt-2 text-sm leading-6 text-zinc-300">${esc(s.note)}</p>
+        <div class="relative overflow-hidden bg-ink-950 p-6 sm:p-8">
+          <div class="bg-dots-dark absolute inset-0" aria-hidden="true"></div>
+          <div class="relative">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
+              <span class="size-2 animate-pulse rounded-full bg-blood-500"></span> Black Box™ incident log
+            </div>
+            <ol class="mt-5 space-y-3 font-mono text-[12.5px] leading-5">
+              ${s.timeline
+                .map(
+                  ([t, e]) =>
+                    `<li class="grid grid-cols-[5.5rem_1fr] gap-3"><span class="text-zinc-600">${esc(t)}</span><span class="text-zinc-300">${esc(e)}</span></li>`,
+                )
+                .join("")}
+            </ol>
+            <div class="mt-8 rounded-lg border border-hazard-400/25 bg-hazard-400/[.06] p-4">
+              <div class="font-mono text-[10px] uppercase tracking-widest text-hazard-400">Adjuster’s note</div>
+              <p class="mt-2 text-sm leading-6 text-zinc-300">${esc(s.note)}</p>
+            </div>
           </div>
         </div>
       </div>
@@ -249,11 +252,47 @@
     }),
   );
 
-  // ---------- Hero terminal typing ----------
-  const term = $("[data-terminal]");
-  if (term && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const lines = $$("[data-line]", term);
-    lines.forEach((l) => (l.style.opacity = 0));
-    lines.forEach((l, i) => setTimeout(() => { l.style.transition = "opacity .25s"; l.style.opacity = 1; }, 350 + i * 520));
+  // ---------- Header hairline on scroll ----------
+  const header = $("[data-header]");
+  if (header) {
+    const onScroll = () => header.classList.toggle("scrolled", scrollY > 8);
+    addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  // ---------- Column-style dot chart (incidents per month, rising) ----------
+  const chart = $("[data-dotchart]");
+  if (chart) {
+    let seed = 7;
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+    const N = 34, W = 600, H = 280;
+    let out = "";
+    for (let i = 0; i < N; i++) {
+      const t = i / (N - 1);
+      const x = 20 + t * (W - 40);
+      const base = H - 30 - Math.pow(t, 1.6) * (H - 80);
+      const hi = base - 8 - rnd() * 34;
+      const lo = base + 10 + rnd() * 24;
+      const op = (0.25 + t * 0.75).toFixed(2);
+      out += `<line x1="${x}" x2="${x}" y1="${hi}" y2="${Math.min(H - 4, lo + 40)}" stroke="url(#fade)" stroke-width="5" stroke-linecap="round" opacity="${op}"/>`;
+      out += `<circle cx="${x}" cy="${hi}" r="4.2" fill="#ff3b3b" opacity="${op}"/>`;
+      if (rnd() > 0.55) out += `<circle cx="${x}" cy="${lo}" r="4.2" fill="#ff9c9c" opacity="${op}"/>`;
+    }
+    chart.innerHTML = `<div class="bg-dots absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_70%_40%,black,transparent_70%)]"></div>
+      <svg viewBox="0 0 ${W} ${H}" class="relative h-full w-full" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".35"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></linearGradient></defs>${out}</svg>
+      <div class="absolute right-0 top-0 rounded-md border border-line bg-white px-2 py-1 font-mono text-[11px] text-zinc-500 shadow-sm">incidents / month <span class="text-blood-600">↑ 4,180%</span></div>`;
+  }
+
+  // ---------- "Prompt & Casualty for" rotating highlight ----------
+  const cycle = $("[data-cycle]");
+  if (cycle && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const items = $$("li", cycle);
+    let i = 0;
+    setInterval(() => {
+      items[i].removeAttribute("data-on");
+      i = (i + 1) % items.length;
+      items[i].setAttribute("data-on", "");
+    }, 2200);
   }
 })();

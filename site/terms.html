@@ -1,29 +1,29 @@
 <!doctype html>
-<html lang="en" class="bg-ink-950">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms &amp; Conditions: Prompt &amp; Casualty AI Mutual</title>
-  <meta name="description" content="Terms and conditions for the Prompt &amp; Casualty AI Mutual concept site, operated by Code By Level LLC. Not insurance." />
+  <meta name="description" content="Terms and conditions for Prompt &amp; Casualty AI Mutual, a satire site operated by Code By Level LLC (California). Not insurance." />
   <meta property="og:title" content="Prompt &amp; Casualty AI Mutual: Insurance for AI agents that go rogue" />
   <meta property="og:description" content="Your agent has root access and no remorse. We have a policy for that." />
-  <meta name="theme-color" content="#050507" />
+  <meta name="theme-color" content="#f6f6f8" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body class="min-h-screen overflow-x-hidden">
 
   <!-- Nav -->
-  <header class="sticky top-0 z-20 border-b border-white/5 bg-ink-950/70 backdrop-blur-xl">
-    <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="Main">
-      <a href="index.html" class="flex items-center gap-2.5 text-white" aria-label="Prompt &amp; Casualty AI Mutual home">
-        <svg viewBox="0 0 32 32" fill="none" class="size-8" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#3f3f46" stroke-width="1.5"/><path d="M8.5 10.5l6 5.5-6 5.5" stroke="#f4f4f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="8" height="3" rx="1" fill="#ff3b3b"/></svg>
-        <span class="text-[15px] font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-serif text-lg font-normal italic text-zinc-400">AI Mutual</span></span>
+  <header class="sticky top-0 z-30 border-b border-transparent bg-canvas/80 backdrop-blur-xl [&.scrolled]:border-line" data-header>
+    <nav class="container-x flex h-16 items-center justify-between" aria-label="Main">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="Prompt &amp; Casualty AI Mutual home">
+        <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#07070a"/><path d="M9 10.5l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="7.5" height="3" rx="1" fill="#ff3b3b"/></svg>
+        <span class="text-[16px] font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-normal text-zinc-400">AI Mutual</span></span>
       </a>
-      <div class="hidden items-center gap-1 md:flex">
+      <div class="hidden items-center gap-1 lg:flex">
         <a class="nav-link" href="index.html#coverage">Coverage</a>
         <a class="nav-link" href="index.html#pricing">Pricing</a>
         <a class="nav-link" href="index.html#engine">Premium Engine™</a>
@@ -31,61 +31,63 @@
         <a class="nav-link" href="terms.html" aria-current="page">Terms</a>
       </div>
       <div class="flex items-center gap-2">
-        <a href="index.html#engine" class="btn-primary hidden sm:inline-flex">Get a quote</a>
-        <button type="button" class="rounded-lg p-2 text-zinc-300 md:hidden" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <a href="index.html#waitlist" class="nav-link hidden sm:inline-flex">File a claim</a>
+        <a href="index.html#engine" class="btn-secondary group hidden !py-2 sm:inline-flex">Get a quote <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5 10.5 8 6 12.5"/></svg></a>
+        <button type="button" class="rounded-lg p-2 lg:hidden" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
           <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </nav>
-    <div id="mobile-menu" class="hidden border-t border-white/5 px-5 py-3 md:hidden" data-menu>
-      <a class="block py-2 text-zinc-300" href="index.html#coverage">Coverage</a>
-      <a class="block py-2 text-zinc-300" href="index.html#pricing">Pricing</a>
-      <a class="block py-2 text-zinc-300" href="index.html#engine">Premium Engine™</a>
-      <a class="block py-2 text-zinc-300" href="scenarios.html">Claims Files</a>
-      <a class="block py-2 text-zinc-300" href="terms.html">Terms</a>
+    <div id="mobile-menu" class="hidden border-t border-line bg-canvas px-5 py-3 lg:hidden" data-menu>
+      <a class="block py-2 font-medium" href="index.html#coverage">Coverage</a>
+      <a class="block py-2 font-medium" href="index.html#pricing">Pricing</a>
+      <a class="block py-2 font-medium" href="index.html#engine">Premium Engine™</a>
+      <a class="block py-2 font-medium" href="scenarios.html">Claims Files</a>
+      <a class="block py-2 font-medium" href="terms.html">Terms</a>
     </div>
   </header>
 
   <main>
-    <section class="relative isolate overflow-hidden border-b border-white/5">
+    <section class="relative isolate overflow-hidden border-b border-line">
       <div class="bg-dots absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_top_left,black_20%,transparent_60%)]"></div>
-      <div class="mx-auto max-w-7xl px-5 pb-14 pt-20 sm:pt-28 lg:px-8">
-        <p class="eyebrow">Legal</p>
-        <h1 class="mt-6 font-serif text-6xl leading-[0.95] text-chrome sm:text-7xl">Terms &amp; <span class="italic">Conditions</span></h1>
-        <p class="mt-6 max-w-2xl text-lg text-zinc-400">This is the serious part. We are serious about it, even though the rest of this site is not.</p>
+      <div class="container-x pb-14 pt-14 lg:pt-20">
+        <span class="chip">Legal</span>
+        <div class="rule"></div>
+        <h1 class="h-display mt-12">Terms &amp; Conditions. <span class="tone">The serious part.</span></h1>
+        <p class="lede mt-6 max-w-2xl">We are serious about this page, even though the rest of the site is not.</p>
         <p class="mt-4 font-mono text-xs text-zinc-500">Effective date: December 13, 2026 · Operated by Code By Level LLC</p>
       </div>
     </section>
 
-    <div class="mx-auto grid max-w-7xl gap-12 px-5 py-16 lg:grid-cols-[16rem_1fr] lg:px-8">
+    <div class="container-x grid gap-12 py-16 lg:grid-cols-[15rem_1fr]">
       <!-- TOC -->
       <aside class="lg:sticky lg:top-24 lg:self-start">
         <nav aria-label="Table of contents" class="text-sm">
-          <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Contents</div>
-          <ol class="mt-4 space-y-2 text-zinc-400">
-            <li><a class="hover:text-white" href="#acceptance">1. Acceptance</a></li>
-            <li><a class="hover:text-white" href="#who-we-are">2. Who we are</a></li>
-            <li><a class="font-medium text-blood-400 hover:text-blood-300" href="#not-insurance">3. Not insurance</a></li>
-            <li><a class="hover:text-white" href="#fiction">4. Satire &amp; fiction</a></li>
-            <li><a class="hover:text-white" href="#use">5. Use of the site</a></li>
-            <li><a class="hover:text-white" href="#data">6. Information &amp; privacy</a></li>
-            <li><a class="hover:text-white" href="#ip">7. Intellectual property</a></li>
-            <li><a class="hover:text-white" href="#third-party">8. Third-party services</a></li>
-            <li><a class="hover:text-white" href="#disclaimer">9. Disclaimer of warranties</a></li>
-            <li><a class="hover:text-white" href="#liability">10. Limitation of liability</a></li>
-            <li><a class="hover:text-white" href="#indemnity">11. Indemnification</a></li>
-            <li><a class="hover:text-white" href="#law">12. Governing law</a></li>
-            <li><a class="hover:text-white" href="#changes">13. Changes</a></li>
-            <li><a class="hover:text-white" href="#misc">14. Miscellaneous</a></li>
-            <li><a class="hover:text-white" href="#contact">15. Contact</a></li>
-            <li class="pt-3"><a class="text-hazard-400 hover:text-hazard-300" href="#exclusions">Appendix Ω: Fictional exclusions</a></li>
+          <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">Contents</div>
+          <ol class="mt-4 space-y-2 text-zinc-500">
+            <li><a class="hover:text-ink-950" href="#acceptance">1. Acceptance</a></li>
+            <li><a class="hover:text-ink-950" href="#who-we-are">2. Who we are</a></li>
+            <li><a class="font-medium text-blood-600 hover:text-blood-700" href="#not-insurance">3. Not insurance</a></li>
+            <li><a class="hover:text-ink-950" href="#fiction">4. Satire &amp; fiction</a></li>
+            <li><a class="hover:text-ink-950" href="#use">5. Use of the site</a></li>
+            <li><a class="hover:text-ink-950" href="#data">6. Information &amp; privacy</a></li>
+            <li><a class="hover:text-ink-950" href="#ip">7. Intellectual property</a></li>
+            <li><a class="hover:text-ink-950" href="#third-party">8. Third-party services</a></li>
+            <li><a class="hover:text-ink-950" href="#disclaimer">9. Disclaimer of warranties</a></li>
+            <li><a class="hover:text-ink-950" href="#liability">10. Limitation of liability</a></li>
+            <li><a class="hover:text-ink-950" href="#indemnity">11. Indemnification</a></li>
+            <li><a class="hover:text-ink-950" href="#law">12. Governing law</a></li>
+            <li><a class="hover:text-ink-950" href="#changes">13. Changes</a></li>
+            <li><a class="hover:text-ink-950" href="#misc">14. Miscellaneous</a></li>
+            <li><a class="hover:text-ink-950" href="#contact">15. Contact</a></li>
+            <li class="pt-3"><a class="text-hazard-700 hover:text-hazard-500" href="#exclusions">Appendix Ω: Fictional exclusions</a></li>
           </ol>
         </nav>
       </aside>
 
       <article class="prose-legal max-w-3xl">
-        <div class="rounded-2xl border border-blood-500/30 bg-blood-500/[.06] p-6">
-          <p class="!mt-0 font-semibold !text-white">Plain-English summary</p>
+        <div class="rounded-2xl border border-blood-200 bg-blood-50 p-6">
+          <p class="!mt-0 font-semibold !text-ink-950">Plain-English summary</p>
           <ul class="!mt-2">
             <li>Prompt &amp; Casualty AI Mutual is a <strong>work of satire</strong> by Code By Level LLC. That is all it is, and all it will ever be.</li>
             <li>It is <strong>not insurance</strong>. We do not sell, offer, quote, or bind insurance of any kind.</li>
@@ -103,7 +105,7 @@
         <p>“Prompt &amp; Casualty AI Mutual” is the name of a purely satirical project owned and operated by Code By Level LLC. Prompt &amp; Casualty AI Mutual is not a separate legal entity, is not a mutual company, has no members or policyholders, and has no capital, reserves, or surplus.</p>
 
         <h2 id="not-insurance">3. Important notice: this is not insurance</h2>
-        <div class="mt-4 rounded-xl border border-white/10 bg-white/[.03] p-5">
+        <div class="mt-4 rounded-xl border border-line bg-white p-5">
           <p class="!mt-0"><strong>NOTHING ON THIS SITE IS AN OFFER TO SELL, A SOLICITATION TO BUY, OR A CONTRACT OF INSURANCE, SURETY, WARRANTY, OR ANY OTHER RISK-TRANSFER OR FINANCIAL PRODUCT.</strong></p>
           <p>Code By Level LLC is not an insurance company, insurer, reinsurer, risk retention group, insurance producer, agent, broker, or adjuster. It is not licensed, registered, or authorized to transact insurance in any jurisdiction. No coverage exists, and no coverage will be provided for any loss, claim, or damage of any kind, whether caused by an AI agent or otherwise.</p>
           <p>All references on the Site to policies, premiums, quotes, coverage, limits, deductibles, riders, claims, payouts, adjusters, underwriting, and similar terms are fictional and for entertainment and illustration only. The “Premium Engine™” produces made-up numbers. They do not reflect any actual rate, risk assessment, or actuarial analysis.</p>
@@ -159,9 +161,9 @@
         <p>Questions about these Terms can be directed to Code By Level LLC <!-- TODO(Code By Level): add official legal contact email or mailing address here before public launch -->through the contact channels it publishes for this project.</p>
 
         <!-- APPENDIX Ω -->
-        <section id="exclusions" class="relative mt-20 scroll-mt-28 overflow-hidden rounded-3xl border border-hazard-400/30 bg-ink-900 p-7 sm:p-10">
+        <section id="exclusions" class="relative mt-20 scroll-mt-28 overflow-hidden rounded-3xl border border-hazard-400/60 bg-hazard-50 p-7 sm:p-10">
           <div class="hazard-stripes absolute inset-x-0 top-0 h-2"></div>
-          <p class="!mt-2 font-mono text-[11px] uppercase tracking-widest !text-hazard-400">Appendix Ω · Fiction · Not legally binding · Spiritually binding</p>
+          <p class="!mt-2 font-mono text-[11px] uppercase tracking-widest !text-hazard-700">Appendix Ω · Fiction · Not legally binding · Spiritually binding</p>
           <h2 class="!mt-3">The (Fictional) Policy Exclusions</h2>
           <p>The following “exclusions” are part of the satire described in Section 4. They create no rights or obligations. They are reproduced here because our fictional underwriters insisted.</p>
           <ol class="mt-6 space-y-1">
@@ -184,28 +186,28 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="border-t border-white/5 bg-ink-950">
-    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
+  <footer>
+    <div class="container-x grid gap-10 py-14 lg:grid-cols-[1.6fr_1fr_1fr]">
       <div>
-        <a href="index.html" class="flex items-center gap-2.5 text-white">
-          <svg viewBox="0 0 32 32" fill="none" class="size-7" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#3f3f46" stroke-width="1.5"/><path d="M8.5 10.5l6 5.5-6 5.5" stroke="#f4f4f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="8" height="3" rx="1" fill="#ff3b3b"/></svg>
-          <span class="font-semibold">Prompt &amp; Casualty <span class="font-serif font-normal italic text-zinc-400">AI Mutual</span></span>
+        <a href="index.html" class="flex items-center gap-2.5">
+          <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#07070a"/><path d="M9 10.5l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="19.5" width="7.5" height="3" rx="1" fill="#ff3b3b"/></svg>
+          <span class="font-semibold tracking-tight">Prompt &amp; Casualty <span class="font-normal text-zinc-400">AI Mutual</span></span>
         </a>
-        <p class="mt-4 max-w-sm text-sm leading-6 text-zinc-500">Pure satire by <span class="text-zinc-300">Code By Level LLC</span>, a California LLC. Not an insurance company, an insurance producer, or a licensed anything. No policies are offered, sold, or bound.</p>
+        <p class="mt-4 max-w-sm text-sm leading-6 text-zinc-500">Pure satire by <span class="text-ink-950">Code By Level LLC</span>, a California LLC. Not an insurance company, an insurance producer, or a licensed anything. No policies are offered, sold, or bound.</p>
       </div>
       <div class="text-sm">
-        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Product</div>
-        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="index.html#coverage">Coverage</a></li><li><a class="hover:text-white" href="index.html#engine">Premium Engine™</a></li><li><a class="hover:text-white" href="scenarios.html">Claims Files</a></li></ul>
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">Product</div>
+        <ul class="mt-4 space-y-2 text-zinc-600"><li><a class="hover:text-ink-950" href="index.html#coverage">Coverage</a></li><li><a class="hover:text-ink-950" href="index.html#engine">Premium Engine™</a></li><li><a class="hover:text-ink-950" href="scenarios.html">Claims Files</a></li></ul>
       </div>
       <div class="text-sm">
-        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">Legal</div>
-        <ul class="mt-4 space-y-2 text-zinc-400"><li><a class="hover:text-white" href="terms.html">Terms &amp; Conditions</a></li><li><a class="hover:text-white" href="terms.html#not-insurance">Not-Insurance Notice</a></li><li><a class="hover:text-white" href="terms.html#exclusions">Policy Exclusions (fictional)</a></li></ul>
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">Legal</div>
+        <ul class="mt-4 space-y-2 text-zinc-600"><li><a class="hover:text-ink-950" href="terms.html">Terms &amp; Conditions</a></li><li><a class="hover:text-ink-950" href="terms.html#not-insurance">Not-Insurance Notice</a></li><li><a class="hover:text-ink-950" href="terms.html#exclusions">Policy Exclusions (fictional)</a></li></ul>
       </div>
     </div>
-    <div class="border-t border-white/5">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-zinc-600 lg:px-8">
+    <div class="border-t border-line">
+      <div class="container-x flex flex-wrap items-center justify-between gap-3 py-6 text-xs text-zinc-500">
         <span>© <span data-year>2026</span> Code By Level LLC. All rights reserved.</span>
-        <span class="font-mono">status: <span class="text-emerald-400">●</span> all agents behaving (as far as we know)</span>
+        <span class="font-mono">status: <span class="text-emerald-500">●</span> all agents behaving (as far as we know)</span>
       </div>
     </div>
   </footer>
