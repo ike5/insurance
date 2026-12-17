@@ -89,7 +89,32 @@
           </div>
         </div>
       </div>
+      ${realityStrip(s.reality)}
     </article>`;
+
+  // Real, sourced reporting under a fictional claim. Styled apart from the fiction on purpose.
+  const realityStrip = (r) =>
+    !r
+      ? ""
+      : `<aside class="flex flex-col gap-4 border-t border-line bg-white p-6 sm:flex-row sm:items-start sm:gap-8 sm:px-8" aria-label="Reality check: real, sourced reporting">
+      <div class="flex shrink-0 items-center gap-2 sm:w-44 sm:flex-col sm:items-start">
+        <span class="inline-flex items-center gap-1.5 rounded-md bg-ink-950 px-2 py-1 font-mono text-[11px] font-medium text-white">
+          <svg class="size-3" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Reality check</span>
+        <span class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">${esc(r.date)}${r.label ? ` · <span class="text-hazard-700">${esc(r.label)}</span>` : ""}</span>
+      </div>
+      <div class="min-w-0">
+        <p class="leading-7 text-ink-950"><span class="font-medium">${r.label === "Simulated" ? "This one happened, in a lab." : "This one happened."}</span> ${esc(r.text)}</p>
+        <p class="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-zinc-500">
+          <span class="uppercase tracking-widest text-zinc-400">Sources</span>
+          ${r.sources
+            .map(
+              ([name, url]) =>
+                `<a class="underline decoration-zinc-300 underline-offset-4 hover:text-ink-950 hover:decoration-ink-950" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>`,
+            )
+            .join("")}
+        </p>
+      </div>
+    </aside>`;
 
   const data = window.PNC_SCENARIOS || [];
   const teasers = $("[data-scenario-teasers]");
