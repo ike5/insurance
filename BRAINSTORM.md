@@ -112,3 +112,11 @@ Choose one: **$2,500 cash**, **1M tokens of sincere apology**, or **one (1) GPU*
 - **Regulatory:** selling insurance without a license is illegal in every US state. The site must clearly say it is a concept or parody with no insurance offer, or the CTAs must become "Join the waitlist" rather than "Buy." We use a waitlist and clear disclaimers.
 - **Trademarks:** the parody mentions no real vendors by name. We say "a major cloud provider," and so on.
 - **Terms:** governed by California law. A contact email still needs adding before launch.
+
+## 8. Direction v3: dark comedy with real alarm
+
+- **Goal:** a viral bit that looks like a real product and doubles as a personal portfolio piece.
+- **Tone:** dark comedy grounded in reality. The fiction must stay plausible, because the real incidents are already this strange.
+- **Real data:** see [`SOURCED_STATS.md`](SOURCED_STATS.md) for about 17 sourced incidents and stats, each with a confidence rating. On-page text names no companies; only the source links do. Nothing there is on the site yet.
+- **LLC:** Code By Level LLC stays as the legal operator, credited quietly ("a project of") in the footer and terms, and kept out of the branding.
+- **Waitlist:** collects no emails, so no privacy policy is needed for now. Revisit this if that changes.
