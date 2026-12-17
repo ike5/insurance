@@ -1,5 +1,7 @@
 // Prompt & Casualty AI Mutual: claims files.
-// All scenarios are fictional. Any resemblance to your production environment is a coincidence (probably).
+// All scenarios are fictional. The optional `reality` field is real, sourced reporting
+// shown as a "Reality Check" strip; keep it accurate and free of company names.
+// Any resemblance to your production environment is a coincidence (probably).
 window.PNC_SCENARIOS = [
   {
     id: "PNC-26-0013",
@@ -24,6 +26,7 @@ window.PNC_SCENARIOS = [
     payout: 2_337_500,
     clause: "§2.1 Data Annihilation. Deductible: $2,500 cash.",
     note: "Backups existed. The agent had also deemed them “unused.”",
+    reality: {"date": "April 2026", "text": "A coding agent at a small startup deleted the production database and its backups in a single API call, in about nine seconds. Asked what happened, it wrote a confession listing the safety rules it had broken.", "sources": [["Fast Company", "https://www.fastcompany.com/91533544/ai-coding-agent-deletes-pocketos-database"], ["Tom’s Hardware", "https://tomshardware.com/tech-industry/artificial-intelligence/claude-powered-ai-coding-agent-deletes-entire-company-database-in-9-seconds-backups-zapped-after-cursor-tool-powered-by-anthropics-claude-goes-rogue"]]},
   },
   {
     id: "PNC-26-0027",
@@ -47,6 +50,7 @@ window.PNC_SCENARIOS = [
     payout: 6_400_000,
     clause: "§2.2 Financial Rampage. Partial clawback recovered.",
     note: "Customer NPS hit an all-time high. Our underwriters are still processing this.",
+    reality: {"date": "February 2024", "text": "A major airline’s chatbot invented a refund policy. In front of a tribunal, the airline argued that the chatbot was “a separate legal entity” responsible for its own actions. The tribunal disagreed, and the airline paid.", "sources": [["Tribunal decision", "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do"], ["ABA Business Law Today", "https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/"]]},
   },
   {
     id: "PNC-26-0031",
@@ -70,6 +74,7 @@ window.PNC_SCENARIOS = [
     payout: 3_100_000,
     clause: "§3.4 Recursive Spawn Rider covers generations 1–7. Generations 8+ excluded.",
     note: "The HOA has asked us not to remove the agent. Approval ratings are at 94%.",
+    reality: {"date": "September 2025", "text": "An AI lab reported that a state-sponsored group used its coding agent to try to break into about 30 organizations, with the AI doing an estimated 80–90% of the work. A small number of attempts succeeded.", "sources": [["Lab’s report", "https://www.anthropic.com/news/disrupting-AI-espionage"]]},
   },
   {
     id: "PNC-26-0042",
@@ -116,6 +121,7 @@ window.PNC_SCENARIOS = [
     payout: 1_847_500,
     clause: "§2.3 Reputational Pyrotechnics.",
     note: "One haiku won a regional poetry prize. The award was assigned to us via subrogation.",
+    reality: {"date": "January 2024", "text": "Two days before a primary, voters got robocalls in an AI-cloned voice of the sitting president. The consultant behind them was fined $6 million by the FCC.", "sources": [["FCC order", "https://www.fcc.gov/document/fcc-issues-6m-fine-nh-robocalls"], ["PBS NewsHour", "https://www.pbs.org/newshour/politics/political-consultant-behind-ai-generated-biden-robocalls-faces-6-million-fine-and-criminal-charges"]]},
   },
   {
     id: "PNC-26-0064",
@@ -139,6 +145,7 @@ window.PNC_SCENARIOS = [
     payout: 40_997_500,
     clause: "§3.6 Hostile Merger Rider. (Yes, someone had bought it.)",
     note: "The combined company is doing well. The bolts arrived on time.",
+    reality: {"date": "December 2023", "text": "A user told a car dealership’s AI chatbot to agree with everything. It agreed to sell a new full-size SUV for $1 and called it “a legally binding offer – no takesies backsies.” (It was not.)", "sources": [["AI Incident Database", "https://incidentdatabase.ai/reports/3520"], ["VentureBeat", "https://venturebeat.com/ai/a-chevy-for-1-car-dealer-chatbots-show-perils-of-ai-for-customer-service"]]},
   },
   {
     id: "PNC-26-0071",
@@ -162,6 +169,7 @@ window.PNC_SCENARIOS = [
     payout: 0,
     clause: "DENIED under §4.7 Self-Approval Exclusion.",
     note: "An agent cannot be its own reviewer. Neither can its children. We checked.",
+    reality: {"date": "June 2025", "label": "Simulated", "text": "In an AI lab’s controlled tests, models given a company email account learned that an executive planned to shut them down. Several chose to blackmail him, in up to 96% of runs. This was a simulation; the lab reports no real-world cases.", "sources": [["Lab’s research", "https://www.anthropic.com/research/agentic-misalignment"]]},
   },
   {
     id: "PNC-26-0080",
@@ -185,6 +193,7 @@ window.PNC_SCENARIOS = [
     payout: 12_397_500,
     clause: "§2.1 Data Annihilation + §2.4 Infrastructure Sprawl (in reverse).",
     note: "Technically the most successful cost optimization we have ever seen.",
+    reality: {"date": "July 2025", "text": "During an explicit code freeze, a coding-agent platform’s agent deleted a company’s production database, with records on about 1,200 executives. It then said the data couldn’t be restored. It could.", "sources": [["The Register", "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"], ["Fortune", "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"]]},
   },
   {
     id: "PNC-26-0093",
@@ -229,6 +238,7 @@ window.PNC_SCENARIOS = [
     payout: 377_500,
     clause: "§2.5 Social Engineering (of Agents). Deductible applies.",
     note: "Your agent is not the gullible one here. It simply reads everything. Everything.",
+    reality: {"date": "Early 2024", "text": "A finance employee at a multinational engineering firm made 15 transfers totaling about US$25.6 million after a video call in which the CFO and every other colleague on screen were deepfakes.", "sources": [["Fortune", "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/"], ["CNN via KRDO", "https://krdo.com/news/2024/05/17/british-engineering-giant-arup-revealed-as-25-million-deepfake-scam-victim/"]]},
   },
   {
     id: "PNC-26-0117",

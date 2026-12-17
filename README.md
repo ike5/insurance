@@ -26,7 +26,7 @@ accidental mergers, and anything else your agent does while *“just trying to h
 <br />
 
 > [!WARNING]
-> **This is not insurance.** Prompt & Casualty AI Mutual is pure satire by **Code By Level LLC**, a California LLC. Nothing here is an offer, solicitation, or contract of insurance. Every scenario, company, and number is made up. See [`site/terms.html`](site/terms.html).
+> **This is not insurance.** Prompt & Casualty AI Mutual is pure satire by **Code By Level LLC**, a California LLC. Nothing here is an offer, solicitation, or contract of insurance. Every scenario, company, and number is made up, except the “Reality Check” notes on the claims page, which summarize real reporting and link to their sources. See [`site/terms.html`](site/terms.html).
 
 ## What’s inside
 
