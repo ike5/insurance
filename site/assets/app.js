@@ -52,77 +52,69 @@
     </a>`;
 
   // Real, sourced reporting under a fictional claim. Styled apart from the fiction on purpose:
-  // white, ink label, the real number first. Hover the sentence for the fuller summary.
+  // white, ink "Real" label, the real number first. Hover the sentence for the fuller summary.
   const realityStrip = (r) =>
     !r
       ? ""
-      : `<aside class="border-t border-line bg-white p-5 sm:px-6" aria-label="Reality check: real, sourced reporting">
-      <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-zinc-400">
-        <span class="inline-flex items-center gap-1.5 rounded bg-ink-950 px-1.5 py-0.5 font-medium text-white"><svg class="size-3" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Real</span>
-        <span>${esc(r.date)}</span>${r.label ? `<span class="text-hazard-700">· ${esc(r.label)}</span>` : ""}
+      : `<aside class="flex flex-col gap-4 border-t border-line bg-white p-6 sm:flex-row sm:items-start sm:gap-8 sm:px-8" aria-label="Reality check: real, sourced reporting">
+      <div class="flex shrink-0 items-center gap-2 sm:w-44 sm:flex-col sm:items-start">
+        <span class="inline-flex items-center gap-1.5 rounded-md bg-ink-950 px-2 py-1 font-mono text-[11px] font-medium text-white">
+          <svg class="size-3" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>Real · sourced</span>
+        <span class="font-mono text-[11px] uppercase tracking-widest text-zinc-400">${esc(r.date)}${r.label ? ` · <span class="text-hazard-700">${esc(r.label)}</span>` : ""}</span>
       </div>
-      <div class="mt-3 text-2xl font-semibold tracking-tight text-ink-950">${esc(r.stat)}</div>
-      <p class="mt-1 text-sm leading-6 text-zinc-600" title="${esc(r.text)}">${esc(r.line)}</p>
-      <p class="mt-2 flex flex-wrap gap-x-3 gap-y-1 font-mono text-[11px] text-zinc-500">
-        ${r.sources
-          .map(
-            ([name, url]) =>
-              `<a class="underline decoration-zinc-300 underline-offset-4 hover:text-ink-950 hover:decoration-ink-950" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>`,
-          )
-          .join("")}
-      </p>
+      <div class="min-w-0">
+        <div class="text-2xl font-semibold tracking-tight text-ink-950">${esc(r.stat)}</div>
+        <p class="mt-1 leading-7 text-zinc-600" title="${esc(r.text)}">${esc(r.line)}</p>
+        <p class="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-zinc-500">
+          <span class="uppercase tracking-widest text-zinc-400">Sources</span>
+          ${r.sources
+            .map(
+              ([name, url]) =>
+                `<a class="underline decoration-zinc-300 underline-offset-4 hover:text-ink-950 hover:decoration-ink-950" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>`,
+            )
+            .join("")}
+        </p>
+      </div>
     </aside>`;
 
-  // Front: hook + payout. Back (hover, focus, or tap): the Black Box log and the adjuster's note.
-  // Both sides share one grid cell, so flipping never changes the card's height.
-  const SIDE = "col-start-1 row-start-1 transition-opacity duration-300";
-  const SHOW_BACK =
-    "group-hover/f:visible group-hover/f:opacity-100 group-focus-visible/f:visible group-focus-visible/f:opacity-100 group-data-[open]/f:visible group-data-[open]/f:opacity-100";
-  const HIDE_FRONT = "group-hover/f:opacity-0 group-focus-visible/f:opacity-0 group-data-[open]/f:opacity-0";
+  // Original claim-file layout: white summary on the left, dark Black Box™ log on the right.
   const fullCard = (s) => `
-    <article id="${s.slug}" data-level="${s.level}" data-verdict="${s.verdict}" class="panel flex scroll-mt-32 flex-col overflow-hidden">
-      <div class="group/f grid flex-1 cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blood-500" tabindex="0" role="button" aria-expanded="false" aria-label="${esc(s.title)}: open the claim file" data-flip>
-        <div class="${SIDE} ${HIDE_FRONT} flex flex-col p-6">
-          <div class="flex flex-wrap items-center gap-2">${levelBadge(s.level)}${verdictBadge(s.verdict)}<span class="ml-auto font-mono text-[11px] text-zinc-400">${s.id}</span></div>
-          <h2 class="mt-6 font-mono text-xs uppercase tracking-widest text-zinc-400">${esc(s.title)}</h2>
-          <p class="mt-2 text-2xl font-semibold leading-tight tracking-[-0.02em]">${esc(s.hook)}</p>
-          <div class="mt-auto flex items-end justify-between gap-4 pt-8">
-            <div><div class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">We paid</div>
-              <div class="mt-1 text-3xl font-medium tracking-tight ${s.payout ? "text-emerald-600" : "text-zinc-400 line-through"}">${money(s.payout)}</div></div>
-            <span class="font-mono text-[11px] text-zinc-400">Hover or tap for the file</span>
-          </div>
+    <article id="${s.slug}" data-level="${s.level}" data-verdict="${s.verdict}" class="panel scroll-mt-32 overflow-hidden">
+      <div class="grid lg:grid-cols-[1.25fr_1fr]">
+        <div class="p-6 sm:p-8">
+          <div class="flex flex-wrap items-center gap-2">${levelBadge(s.level)}${verdictBadge(s.verdict)}
+            <span class="ml-auto font-mono text-[11px] text-zinc-400">CLAIM ${s.id}</span></div>
+          <h2 class="mt-7 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">${esc(s.title)}</h2>
+          <p class="mt-3 text-xl leading-snug text-zinc-500">${esc(s.hook)}</p>
+          <dl class="mt-8 grid grid-cols-3 gap-px overflow-hidden rounded-lg border border-line bg-line text-sm">
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Insured</dt><dd class="mt-1">${esc(s.insured)}</dd></div>
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Damages</dt><dd class="mt-1 font-medium text-blood-600">${usd(s.damages)}</dd></div>
+            <div class="bg-canvas p-4"><dt class="font-mono text-[10px] uppercase tracking-widest text-zinc-400">Payout</dt><dd class="mt-1 font-medium ${s.payout ? "text-emerald-600" : "text-zinc-400 line-through"}">${usd(s.payout)}</dd></div>
+          </dl>
         </div>
-        <div class="${SIDE} ${SHOW_BACK} invisible relative overflow-hidden bg-ink-950 p-6 opacity-0">
+        <div class="relative overflow-hidden bg-ink-950 p-6 sm:p-8">
           <div class="bg-dots-dark absolute inset-0" aria-hidden="true"></div>
           <div class="relative">
-            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500"><span class="size-2 animate-pulse rounded-full bg-blood-500"></span>Black Box™ · ${esc(s.insured)}</div>
-            <ol class="mt-4 space-y-2 font-mono text-[12px] leading-5">
-              ${s.timeline.map(([t, e]) => `<li class="grid grid-cols-[4.75rem_1fr] gap-3"><span class="text-zinc-600">${esc(t)}</span><span class="text-zinc-300">${esc(e)}</span></li>`).join("")}
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
+              <span class="size-2 animate-pulse rounded-full bg-blood-500"></span> Black Box™ incident log
+            </div>
+            <ol class="mt-5 space-y-3 font-mono text-[12.5px] leading-5">
+              ${s.timeline
+                .map(
+                  ([t, e]) =>
+                    `<li class="grid grid-cols-[5.5rem_1fr] gap-3"><span class="text-zinc-600">${esc(t)}</span><span class="text-zinc-300">${esc(e)}</span></li>`,
+                )
+                .join("")}
             </ol>
-            <p class="mt-5 border-l-2 border-hazard-400 pl-3 text-sm leading-6 text-zinc-300"><span class="font-mono text-[10px] uppercase tracking-widest text-hazard-400">Adjuster</span><br />${esc(s.note)}</p>
-            <div class="mt-5 flex gap-6 font-mono text-xs"><span class="text-zinc-500">Damages <span class="text-blood-400">${usd(s.damages)}</span></span><span class="text-zinc-500">Paid <span class="${s.payout ? "text-emerald-400" : "text-zinc-500"}">${money(s.payout)}</span></span></div>
+            <div class="mt-8 rounded-lg border border-hazard-400/25 bg-hazard-400/[.06] p-4">
+              <div class="font-mono text-[10px] uppercase tracking-widest text-hazard-400">Adjuster’s note</div>
+              <p class="mt-2 text-sm leading-6 text-zinc-300">${esc(s.note)}</p>
+            </div>
           </div>
         </div>
       </div>
       ${realityStrip(s.reality)}
     </article>`;
-
-  // Tap, or press Enter/Space, to flip a card. Hover devices also flip on hover.
-  const bindFlips = (root) =>
-    $$("[data-flip]", root).forEach((el) => {
-      const toggle = () => {
-        const open = !el.hasAttribute("data-open");
-        el.toggleAttribute("data-open", open);
-        el.setAttribute("aria-expanded", String(open));
-      };
-      el.addEventListener("click", toggle);
-      el.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          toggle();
-        }
-      });
-    });
 
   const data = window.PNC_SCENARIOS || [];
   const teasers = $("[data-scenario-teasers]");
@@ -134,7 +126,6 @@
   const list = $("[data-scenario-list]");
   if (list) {
     list.innerHTML = data.map(fullCard).join("");
-    bindFlips(list);
     const totals = $("[data-scenario-totals]");
     if (totals) {
       const dmg = data.reduce((a, s) => a + s.damages, 0);
